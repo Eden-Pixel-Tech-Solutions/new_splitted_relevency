@@ -1,0 +1,40 @@
+{
+  "relevancy_score": 0,
+  "suggested_product": {
+    "item_category": "Semi Automated Biochemistry Analyzer",
+    "product_code": "SAACNQ-01",
+    "product_name": "CliniQuant",
+    "segment": "SAA Biochemistry",
+    "match_score": 0
+  },
+  "deviations": [
+    {
+      "specification": "section",
+      "tender_requirement": "F",
+      "product_offered": "Not specified",
+      "status": "Not Specified",
+      "reason": "Product specification not available in database"
+    },
+    {
+      "specification": "list_of_requirements",
+      "tender_requirement": "Section E",
+      "product_offered": "Not specified",
+      "status": "Not Specified",
+      "reason": "Product specification not available in database"
+    },
+    {
+      "specification": "list_of_requirements_details",
+      "tender_requirement": "['3 part hematology analyser', 'A Scan', 'Anesthesia Workstation', 'Auto - refractometer', 'Auto Kerato Refractometer', 'Automated ESR analyser', 'B Scan', 'Blood Warmer', 'Cell counter automatic (5 part) for haematology', 'CO2 Cylinder D Type', 'Crashcart with Multiparamonitor', 'Deep freezer (-20 deg C)', 'Deep freezer (-80 deg C)', 'Defibrillator', 'Defibrillator (AED plus Manual ECG)', 'Dental Chair With All Probes & Compressor', 'Dental X Ray', 'ECG Machine - 3 Channel', 'Electrolyte analyser', 'Fundus camera', 'Hemoglobinometer', 'Multipara Monitor', 'N2O Cylinder D type', 'Oxygen Concentrator', 'Resuscitation Bed', 'Semi automated Biochemistry Analyser', 'Slit Lamp', 'Spirometer', 'Surgical Diathermy - Bipolar', 'Transport Monitor', 'Transport Ventilator', 'Turbidometer', 'Ventilator', 'Granite Name Board', 'Vinyil Flexible Sun Board', 'Online UPS 2 KVA', 'Wiring 2x1.5 sqmm + 1x1.5 sqmm earth wire', 'Wiring 2x2.5 sqmm + 1x2.5 sqmm earth wire', 'Wiring 2x4 sqmm + 1x4 sqmm earth wire', 'PVC conduit 20mm', 'PVC conduit 25mm', 'Blanking plate Modular type', 'Modular Boxes and cover plate 3 module', 'Modular Boxes and cover plate 6 module', 'Switches, sockets, modular type 5by6 amps switch', 'Switches, sockets, modular type 3pin 5by6 amps socket outlet', 'switches, socket, modular type 15 by 16 amps switch', 'DB and MCB 6way 4 plus 18, double door horizontal', 'DB and MCB 8way 4 plus 24, double door horizontal', 'DB and MCB 4way 4 plus 12, double door vertical', 'Single pole MCB', 'LT Cables 3.5x50 sqmm', 'LT Cables 3.5x35 sqmm', 'LT Cables 4x25 sqmm', 'LT Cables 4x16 sqmm', 'Earthing GI Earth plate', 'Earthing GI Earth strip- Ground', 'Earthing GI Earth strip- Surface', 'Earthing GI Earth wire', 'Earthing Copper Earth Bus strip', 'Plumbing CPVC Pipe 20mm', 'Plumbing CPVC Pipe 25mm', 'Plumbing CPVC Pipe 32mm', 'Plumbing Angle Valve']",
+      "product_offered": "Not specified",
+      "status": "Not Specified",
+      "reason": "Product specification not available in database"
+    },
+    {
+      "specification": "parameters",
+      "tender_requirement": "{'instrument_configuration': 'Specified for each equipment as per detailed specifications', 'measurement_assay_principles': 'Electrical impedance, photometric cyanide-free hemoglobin estimation, impedance method, photometric method, flow cytometry, nephelometric principles, ion selective electrode measurement, etc.', 'capacity_throughput_sample_handling': 'Specific capacities and throughput detailed per equipment (e.g., 20 samples simultaneously in ESR analyser, 60-80 samples/hour, etc.)', 'hardware_software_electrical_safety': 'CE/CDSCO approved, power ratings specified, software updates during warranty, electrical safety and power input details as per equipment datasheets', 'certifications': 'CE, CDSCO, and other relevant approvals as per technical specifications'}",
+      "product_offered": "Not specified",
+      "status": "Not Specified",
+      "reason": "Product specification not available in database"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "relevancy_score": 92,
+  "suggested_product": {
+    "item_category": "3-Part Hematology Analyzer",
+    "product_code": "HMTCLQ-17",
+    "product_name": "CelQuant Edge",
+    "segment": "Hematology",
+    "match_score": 92
+  },
+  "deviations": [
+    {
+      "specification": "Hematology Analyzer Type",
+      "tender_requirement": "3 part hematology analyser",
+      "product_offered": "3-Part Hematology Analyzer",
+      "status": "Complied",
+      "reason": "Exact match with tender requirement"
+    },
+    {
+      "specification": "Measurement Assay Principles",
+      "tender_requirement": "Electrical impedance, photometric cyanide-free hemoglobin estimation, impedance method, photometric method, flow cytometry, nephelometric principles, ion selective electrode measurement, etc.",
+      "product_offered": "Impedance method for cell counting, Cyanide-free colorimetric method for HGB measurement",
+      "status": "Complied",
+      "reason": "Product meets the requirement with equivalent measurement principles"
+    },
+    {
+      "specification": "Throughput",
+      "tender_requirement": "Specific capacities and throughput detailed per equipment (e.g., 20 samples simultaneously in ESR analyser, 60-80 samples/hour, etc.)",
+      "product_offered": "Up to 60 tests per hour",
+      "status": "Complied",
+      "reason": "Product meets the throughput requirement"
+    },
+    {
+      "specification": "Power Requirements",
+      "tender_requirement": "CE/CDSCO approved, power ratings specified, software updates during warranty, electrical safety and power input details as per equipment datasheets",
+      "product_offered": "Input voltage: 220V, 50Hz, Power consumption: ≤ 150VA",
+      "status": "Complied",
+      "reason": "Product provides specified power ratings and complies with electrical safety"
+    },
+    {
+      "specification": "Certifications",
+      "tender_requirement": "CE, CDSCO, and other relevant approvals as per technical specifications",
+      "product_offered": "Not specified",
+      "status": "Not Specified",
+      "reason": "Product certification details not provided in the specifications"
+    },
+    {
+      "specification": "Sample Modes",
+      "tender_requirement": "Specific sample handling modes",
+      "product_offered": "Whole Blood, Pre-diluted Blood",
+      "status": "Complied",
+      "reason": "Product meets the requirement for sample handling modes"
+    },
+    {
+      "specification": "Display",
+      "tender_requirement": "LCD display with Touch Key board",
+      "product_offered": "10.4 inch high-resolution touch screen",
+      "status": "Complied",
+      "reason": "Product offers touch screen which meets LCD touch keyboard requirement"
+    },
+    {
+      "specification": "Quality Control System",
+      "tender_requirement": "Quality control features",
+      "product_offered": "Automatic QC chart generation, Mean, SD and CV calculation",
+      "status": "Complied",
+      "reason": "Product includes specified quality control features"
+    },
+    {
+      "specification": "Calibration System",
+      "tender_requirement": "Calibration features",
+      "product_offered": "Manual calibration, Automatic calibration, Calibration data storage, Software upgrading via USB port",
+      "status": "Complied",
+      "reason": "Product meets the calibration system requirements"
+    },
+    {
+      "specification": "Data Management",
+      "tender_requirement": "Data management features",
+      "product_offered": "Storage capacity: Up to 10,000 sample results, Multiple condition-based queries, Data import/export via USB port",
+      "status": "Complied",
+      "reason": "Product meets the data management requirements"
+    },
+    {
+      "specification": "External Devices Supported",
+      "tender_requirement": "Support for external devices",
+      "product_offered": "Keyboard, Mouse, Barcode scanner, Multiple printers",
+      "status": "Complied",
+      "reason": "Product supports specified external devices"
+    },
+    {
+      "specification": "Operating Environment",
+      "tender_requirement": "Operating conditions",
+      "product_offered": "Temperature: 10 – 30°C, Relative humidity: ≤ 70%",
+      "status": "Complied",
+      "reason": "Product meets the operating environment requirements"
+    },
+    {
+      "specification": "Weight",
+      "tender_requirement": "Weight specifications",
+      "product_offered": "23 kg",
+      "status": "Complied",
+      "reason": "Product meets the weight requirement"
+    },
+    {
+      "specification": "Dimensions",
+      "tender_requirement": "Dimensions specifications",
+      "product_offered": "Width: 368 mm, Depth: 488 mm, Height: 475 mm",
+      "status": "Complied",
+      "reason": "Product meets the dimension requirements"
+    }
+  ]
+}

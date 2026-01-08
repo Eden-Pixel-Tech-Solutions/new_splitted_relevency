@@ -73,6 +73,6 @@ def predict_endo(query, top_k=5):
 if __name__ == "__main__":
     print(
         json.dumps(
-            predict_endo("Silk black 3-0 x 90 - 25mm half circlr round body"), indent=2
+            predict_endo("Synthetic Suture Absorbable Polygalactin 9 or 10 Polyglycolic Acid coated with Polycaprolate size 2 to 0 70 to 90 cm 12 circle Reverse cutting 20 to 25 mm"), indent=2
         )
     )

@@ -58,6 +58,7 @@ def fetch_pending_tenders(limit=50):
         SELECT bid_number, detail_url
         FROM gem_tenders
         WHERE bid_number NOT IN (SELECT bid_number FROM gem_tender_docs)
+        ORDER BY main_relevency_score DESC
         LIMIT %s
     """, (limit,))
 

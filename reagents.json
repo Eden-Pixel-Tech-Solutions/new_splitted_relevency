@@ -1,0 +1,3414 @@
+[
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "ALBFSR-01",
+    "product_name": "ALBUMIN",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 721,
+      "ctp": 335
+    },
+    "tier_pricing": {
+      "tier_1": 297,
+      "tier_2": 261,
+      "tier_3": 255,
+      "tier_4": 229
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "TPRFSR-01",
+    "product_name": "TOTAL PROTEIN",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 647,
+      "ctp": 300
+    },
+    "tier_pricing": {
+      "tier_1": 268,
+      "tier_2": 236,
+      "tier_3": 229,
+      "tier_4": 206
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "BILFSR-01",
+    "product_name": "BILIRUBIN (TOTAL & DIRECT)",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 1319,
+      "ctp": 612
+    },
+    "tier_pricing": {
+      "tier_1": 548,
+      "tier_2": 482,
+      "tier_3": 465,
+      "tier_4": 418
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CAOFSR-01",
+    "product_name": "CALCIUM - OCPC",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": 718,
+      "ctp": 342
+    },
+    "tier_pricing": {
+      "tier_1": 307,
+      "tier_2": 270,
+      "tier_3": 254,
+      "tier_4": 229
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "MTPFSR-01",
+    "product_name": "MICROPROTEIN",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": 1159,
+      "ctp": 576
+    },
+    "tier_pricing": {
+      "tier_1": 516,
+      "tier_2": 454,
+      "tier_3": 428,
+      "tier_4": 385
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "ALPFSR-01",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "4 x 10",
+    "pricing": {
+      "mrp": 943,
+      "ctp": 460
+    },
+    "tier_pricing": {
+      "tier_1": 411,
+      "tier_2": 362,
+      "tier_3": 343,
+      "tier_4": 308
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "ALPFSR-02",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "5 x 20",
+    "pricing": {
+      "mrp": 2226,
+      "ctp": 987
+    },
+    "tier_pricing": {
+      "tier_1": 884,
+      "tier_2": 778,
+      "tier_3": 734,
+      "tier_4": 659
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CHDFSR-01",
+    "product_name": "CHLORIDE",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": 462,
+      "ctp": 215
+    },
+    "tier_pricing": {
+      "tier_1": 193,
+      "tier_2": 170,
+      "tier_3": 160,
+      "tier_4": 144
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "DBLFSR-01",
+    "product_name": "DIRECT BILIRUBIN",
+    "pack_size": "4 x 25",
+    "pricing": {
+      "mrp": 441,
+      "ctp": 248
+    },
+    "tier_pricing": {
+      "tier_1": 222,
+      "tier_2": 195,
+      "tier_3": 193,
+      "tier_4": 190
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CLWFSR-01",
+    "product_name": "CELL WASH",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 588,
+      "ctp": 400
+    },
+    "tier_pricing": {
+      "tier_1": 365,
+      "tier_2": 321,
+      "tier_3": 321,
+      "tier_4": 321
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "URCFSR-02",
+    "product_name": "URIC ACID",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 2657,
+      "ctp": 1498
+    },
+    "tier_pricing": {
+      "tier_1": 1341,
+      "tier_2": 1180,
+      "tier_3": 1137,
+      "tier_4": 1022
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CHOFSR-01",
+    "product_name": "CHOLESTEROL",
+    "pack_size": "4 x 25",
+    "pricing": {
+      "mrp": 1279,
+      "ctp": 729
+    },
+    "tier_pricing": {
+      "tier_1": 652,
+      "tier_2": 574,
+      "tier_3": 537,
+      "tier_4": 482
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "TBLFSR-01",
+    "product_name": "TOTAL BILIRUBIN",
+    "pack_size": "4 x 25",
+    "pricing": {
+      "mrp": 535,
+      "ctp": 292
+    },
+    "tier_pricing": {
+      "tier_1": 261,
+      "tier_2": 230,
+      "tier_3": 215,
+      "tier_4": 193
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "GPTFSR-01",
+    "product_name": "SGPT",
+    "pack_size": "4 x 20 / 4 x 5",
+    "pricing": {
+      "mrp": 1424,
+      "ctp": 696
+    },
+    "tier_pricing": {
+      "tier_1": 623,
+      "tier_2": 548,
+      "tier_3": 511,
+      "tier_4": 459
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CHOFSR-02",
+    "product_name": "CHOLESTEROL",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 3108,
+      "ctp": 1350
+    },
+    "tier_pricing": {
+      "tier_1": 1214,
+      "tier_2": 1068,
+      "tier_3": 992,
+      "tier_4": 892
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "UREFSR-01",
+    "product_name": "UREA",
+    "pack_size": "4 x 20 / 4 x 5",
+    "pricing": {
+      "mrp": 1571,
+      "ctp": 760
+    },
+    "tier_pricing": {
+      "tier_1": 684,
+      "tier_2": 602,
+      "tier_3": 559,
+      "tier_4": 502
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "UREFSR-02",
+    "product_name": "UREA (with 2 standards)",
+    "pack_size": "4 x 100 / 2 x 50",
+    "pricing": {
+      "mrp": 6080,
+      "ctp": 2807
+    },
+    "tier_pricing": {
+      "tier_1": 2513,
+      "tier_2": 2211,
+      "tier_3": 2054,
+      "tier_4": 1846
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "URCFSR-01",
+    "product_name": "URIC ACID",
+    "pack_size": "4 x 10",
+    "pricing": {
+      "mrp": 794,
+      "ctp": 429
+    },
+    "tier_pricing": {
+      "tier_1": 384,
+      "tier_2": 338,
+      "tier_3": 314,
+      "tier_4": 282
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "GOTFSR-01",
+    "product_name": "SGOT",
+    "pack_size": "4 x 20 / 4 x 5",
+    "pricing": {
+      "mrp": 1507,
+      "ctp": 733
+    },
+    "tier_pricing": {
+      "tier_1": 657,
+      "tier_2": 578,
+      "tier_3": 534,
+      "tier_4": 480
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CREFSR-03",
+    "product_name": "CREATININE",
+    "pack_size": "2 x 25 / 2 x 25",
+    "pricing": {
+      "mrp": 722,
+      "ctp": 351
+    },
+    "tier_pricing": {
+      "tier_1": 315,
+      "tier_2": 277,
+      "tier_3": 255,
+      "tier_4": 230
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "BILFSR-02",
+    "product_name": "BILIRUBIN (TOTAL & DIRECT)",
+    "pack_size": "2 x 200",
+    "pricing": {
+      "mrp": 2476,
+      "ctp": 1201
+    },
+    "tier_pricing": {
+      "tier_1": 1075,
+      "tier_2": 946,
+      "tier_3": 867,
+      "tier_4": 780
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CAAFSR-01",
+    "product_name": "CALCIUM - ARSENAZO",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": 965,
+      "ctp": 470
+    },
+    "tier_pricing": {
+      "tier_1": 422,
+      "tier_2": 371,
+      "tier_3": 338,
+      "tier_4": 304
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "HDCFSR-01",
+    "product_name": "HDL - CHOLESTEROL",
+    "pack_size": "4 x 25",
+    "pricing": {
+      "mrp": 1291,
+      "ctp": 629
+    },
+    "tier_pricing": {
+      "tier_1": 564,
+      "tier_2": 496,
+      "tier_3": 452,
+      "tier_4": 406
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CREFSR-04",
+    "product_name": "CREATININE",
+    "pack_size": "3 x 50 / 3 x 50",
+    "pricing": {
+      "mrp": 2100,
+      "ctp": 908
+    },
+    "tier_pricing": {
+      "tier_1": 813,
+      "tier_2": 715,
+      "tier_3": 651,
+      "tier_4": 585
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "PHOFSR-01",
+    "product_name": "PHOSPHOROUS",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": 579,
+      "ctp": 284
+    },
+    "tier_pricing": {
+      "tier_1": 255,
+      "tier_2": 224,
+      "tier_3": 204,
+      "tier_4": 183
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "AMYFSR-01",
+    "product_name": "AMYLASE",
+    "pack_size": "4 x 10",
+    "pricing": {
+      "mrp": 4851,
+      "ctp": 2350
+    },
+    "tier_pricing": {
+      "tier_1": 2118,
+      "tier_2": 1864,
+      "tier_3": 1697,
+      "tier_4": 1526
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "GLUFSR-03",
+    "product_name": "GLUCOSE",
+    "pack_size": "4 x 250",
+    "pricing": {
+      "mrp": 2489,
+      "ctp": 1150
+    },
+    "tier_pricing": {
+      "tier_1": 1030,
+      "tier_2": 906,
+      "tier_3": 826,
+      "tier_4": 742
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "LDHFSR-01",
+    "product_name": "LDH - P",
+    "pack_size": "1 x 8 / 1 x 2",
+    "pricing": {
+      "mrp": 571,
+      "ctp": 279
+    },
+    "tier_pricing": {
+      "tier_1": 251,
+      "tier_2": 221,
+      "tier_3": 200,
+      "tier_4": 180
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "GGTFSR-01",
+    "product_name": "GGT",
+    "pack_size": "1 x 8 / 1 x 2",
+    "pricing": {
+      "mrp": 809,
+      "ctp": 361
+    },
+    "tier_pricing": {
+      "tier_1": 324,
+      "tier_2": 285,
+      "tier_3": 260,
+      "tier_4": 233
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CKMFSR-01",
+    "product_name": "CK MB",
+    "pack_size": "2 x 8 / 2 x 2",
+    "pricing": {
+      "mrp": 4058,
+      "ctp": 1982
+    },
+    "tier_pricing": {
+      "tier_1": 1774,
+      "tier_2": 1561,
+      "tier_3": 1423,
+      "tier_4": 1278
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CKNFSR-01",
+    "product_name": "CK NAC",
+    "pack_size": "2 x 8 / 2 x 2",
+    "pricing": {
+      "mrp": 1610,
+      "ctp": 784
+    },
+    "tier_pricing": {
+      "tier_1": 701,
+      "tier_2": 617,
+      "tier_3": 562,
+      "tier_4": 506
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "TRGFSR-01",
+    "product_name": "TRIGLYCERIDE",
+    "pack_size": "4 x 25",
+    "pricing": {
+      "mrp": 3330,
+      "ctp": 1630
+    },
+    "tier_pricing": {
+      "tier_1": 1459,
+      "tier_2": 1284,
+      "tier_3": 1170,
+      "tier_4": 1051
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "TRGFSR-02",
+    "product_name": "TRIGLYCERIDE",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 6825,
+      "ctp": 2917
+    },
+    "tier_pricing": {
+      "tier_1": 2610,
+      "tier_2": 2297,
+      "tier_3": 2094,
+      "tier_4": 1881
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "LIPFSR-01",
+    "product_name": "LIPASE",
+    "pack_size": "1 x 16 / 1 x 10",
+    "pricing": {
+      "mrp": 6949,
+      "ctp": 3850
+    },
+    "tier_pricing": {
+      "tier_1": 3435,
+      "tier_2": 3023,
+      "tier_3": 2754,
+      "tier_4": 2475
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "HDLFSR-02",
+    "product_name": "HDL Direct",
+    "pack_size": "4 x 30 / 4 x 10",
+    "pricing": {
+      "mrp": 12647,
+      "ctp": 6500
+    },
+    "tier_pricing": {
+      "tier_1": 5898,
+      "tier_2": 5190,
+      "tier_3": 4730,
+      "tier_4": 4250
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "LDLFSR-01",
+    "product_name": "LDL CHOLESTEROL - DIRECT",
+    "pack_size": "1 x 24 / 1 x 8",
+    "pricing": {
+      "mrp": 7781,
+      "ctp": 3186
+    },
+    "tier_pricing": {
+      "tier_1": 2852,
+      "tier_2": 2510,
+      "tier_3": 2287,
+      "tier_4": 2055
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "LDLFSR-02",
+    "product_name": "LDL CHOLESTEROL - DIRECT",
+    "pack_size": "2 x 30 / 2 x 10",
+    "pricing": {
+      "mrp": 14455,
+      "ctp": 6990
+    },
+    "tier_pricing": {
+      "tier_1": 6390,
+      "tier_2": 5623,
+      "tier_3": 5124,
+      "tier_4": 4605
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "HDLFSR-01",
+    "product_name": "HDL Direct",
+    "pack_size": "2 x 24 / 2 x 8",
+    "pricing": {
+      "mrp": 7820,
+      "ctp": 3515
+    },
+    "tier_pricing": {
+      "tier_1": 3147,
+      "tier_2": 2769,
+      "tier_3": 2507,
+      "tier_4": 2253
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "GLUFSR-02",
+    "product_name": "GLUCOSE",
+    "pack_size": "5 x 100",
+    "pricing": {
+      "mrp": 1348,
+      "ctp": 690
+    },
+    "tier_pricing": {
+      "tier_1": 618,
+      "tier_2": 544,
+      "tier_3": 476,
+      "tier_4": 428
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "ALBFSR-02",
+    "product_name": "ALBUMIN (With 2 Standards)",
+    "pack_size": "2 x 500",
+    "pricing": {
+      "mrp": 1570,
+      "ctp": 1021
+    },
+    "tier_pricing": {
+      "tier_1": 900,
+      "tier_2": 790,
+      "tier_3": 720,
+      "tier_4": 600
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "BILFSR-03",
+    "product_name": "BILIRUBIN (TOTAL & DIRECT)",
+    "pack_size": "4 x 250",
+    "pricing": {
+      "mrp": 2020,
+      "ctp": 1313
+    },
+    "tier_pricing": {
+      "tier_1": 1155,
+      "tier_2": 1020,
+      "tier_3": 900,
+      "tier_4": 700
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "BILFSR-04",
+    "product_name": "BILIRUBIN (TOTAL & DIRECT)",
+    "pack_size": "2 x 500",
+    "pricing": {
+      "mrp": 1680,
+      "ctp": 1092
+    },
+    "tier_pricing": {
+      "tier_1": 961,
+      "tier_2": 850,
+      "tier_3": 790,
+      "tier_4": 700
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "CHOFSR-03",
+    "product_name": "CHOLESTEROL (With 2 Standards)",
+    "pack_size": "5 x 100",
+    "pricing": {
+      "mrp": 3360,
+      "ctp": 2184
+    },
+    "tier_pricing": {
+      "tier_1": 1922,
+      "tier_2": 1700,
+      "tier_3": 1650,
+      "tier_4": 1600
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "CREFSR-05",
+    "product_name": "CREATININE (With 2 Standards)",
+    "pack_size": "2 x 250",
+    "pricing": {
+      "mrp": 1010,
+      "ctp": 780
+    },
+    "tier_pricing": {
+      "tier_1": 686,
+      "tier_2": 605,
+      "tier_3": 595,
+      "tier_4": 590
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "CREFSR-06",
+    "product_name": "CREATININE (With 2 Standards)",
+    "pack_size": "2 x 500",
+    "pricing": {
+      "mrp": 1680,
+      "ctp": 1480
+    },
+    "tier_pricing": {
+      "tier_1": 1380,
+      "tier_2": 1270,
+      "tier_3": 1210,
+      "tier_4": 1170
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "GLUFSR-04",
+    "product_name": "GLUCOSE (With 2 Standards)",
+    "pack_size": "4 x 500",
+    "pricing": {
+      "mrp": 3580,
+      "ctp": 2327
+    },
+    "tier_pricing": {
+      "tier_1": 2048,
+      "tier_2": 1800,
+      "tier_3": 1680,
+      "tier_4": 1300
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "GOTFSR-02",
+    "product_name": "SGOT",
+    "pack_size": "4 x 100 / 2 x 50",
+    "pricing": {
+      "mrp": 4480,
+      "ctp": 2912
+    },
+    "tier_pricing": {
+      "tier_1": 2563,
+      "tier_2": 2255,
+      "tier_3": 2025,
+      "tier_4": 1750
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "GPTFSR-02",
+    "product_name": "SGPT",
+    "pack_size": "4 x 100 / 2 x 50",
+    "pricing": {
+      "mrp": 4480,
+      "ctp": 2912
+    },
+    "tier_pricing": {
+      "tier_1": 2563,
+      "tier_2": 2255,
+      "tier_3": 2025,
+      "tier_4": 1850
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "TPRFSR-02",
+    "product_name": "TOTAL PROTEIN",
+    "pack_size": "2 x 500",
+    "pricing": {
+      "mrp": 1570,
+      "ctp": 1021
+    },
+    "tier_pricing": {
+      "tier_1": 898,
+      "tier_2": 800,
+      "tier_3": 780,
+      "tier_4": 750
+    }
+  },
+  {
+    "category": "FluidStableReagentsJumboPacks",
+    "sub_category": "FSR-Jumbo",
+    "product_code": "URCFSR-03",
+    "product_name": "URIC ACID (With 2 Standards)",
+    "pack_size": "10 x 50",
+    "pricing": {
+      "mrp": 5040,
+      "ctp": 3276
+    },
+    "tier_pricing": {
+      "tier_1": 2883,
+      "tier_2": 2535,
+      "tier_3": 2350,
+      "tier_4": 1850
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "ALPFDR-02",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "5 x 10",
+    "pricing": {
+      "mrp": 1200,
+      "ctp": 790
+    },
+    "tier_pricing": {
+      "tier_1": 695,
+      "tier_2": 521,
+      "tier_3": 521,
+      "tier_4": 521
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GLUFDR-02",
+    "product_name": "GLUCOSE FDR",
+    "pack_size": "5 x 100",
+    "pricing": {
+      "mrp": 1260,
+      "ctp": 819
+    },
+    "tier_pricing": {
+      "tier_1": 721,
+      "tier_2": 635,
+      "tier_3": 575,
+      "tier_4": 438
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GLUFDR-04",
+    "product_name": "GLUCOSE (With 2 Stds)",
+    "pack_size": "5 x 1000",
+    "pricing": {
+      "mrp": 3920,
+      "ctp": 2748
+    },
+    "tier_pricing": {
+      "tier_1": 2471,
+      "tier_2": 2175,
+      "tier_3": 2100,
+      "tier_4": 2000
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GOTFDR-02",
+    "product_name": "SGOT FDR",
+    "pack_size": "5 x 10",
+    "pricing": {
+      "mrp": 930,
+      "ctp": 605
+    },
+    "tier_pricing": {
+      "tier_1": 532,
+      "tier_2": 470,
+      "tier_3": 425,
+      "tier_4": 335
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GPTFDR-02",
+    "product_name": "SGPT FDR",
+    "pack_size": "5 x 10",
+    "pricing": {
+      "mrp": 930,
+      "ctp": 605
+    },
+    "tier_pricing": {
+      "tier_1": 532,
+      "tier_2": 470,
+      "tier_3": 425,
+      "tier_4": 335
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "UREFDR-02",
+    "product_name": "UREA FDR",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": 3090,
+      "ctp": 2009
+    },
+    "tier_pricing": {
+      "tier_1": 1768,
+      "tier_2": 1555,
+      "tier_3": 1350,
+      "tier_4": 1049
+    }
+  },
+  {
+    "category": "GluQuantA1cReagents",
+    "sub_category": "GluQuantA1cReagents",
+    "product_code": "HPLDBT-01",
+    "product_name": "HbA1c Kit (HPLC)",
+    "pack_size": "2x400 Tests",
+    "pricing": {
+      "mrp": 323100,
+      "ctp": 96162
+    },
+    "tier_pricing": {
+      "tier_1": 92000,
+      "tier_2": 86545,
+      "tier_3": 52000,
+      "tier_4": 48000
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "OHVFQ4-01",
+    "product_name": "Vitamin D",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 22243,
+      "ctp": 6620
+    },
+    "tier_pricing": {
+      "tier_1": 265,
+      "tier_2": 6250,
+      "tier_3": 250,
+      "tier_4": 5625
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "CCPFQ4-01",
+    "product_name": "Anti-CCP Plus",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 28661,
+      "ctp": 8530
+    },
+    "tier_pricing": {
+      "tier_1": 341,
+      "tier_2": 8055,
+      "tier_3": 322,
+      "tier_4": 7250
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "CMBFQ4-01",
+    "product_name": "CK-MB",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 14330,
+      "ctp": 4265
+    },
+    "tier_pricing": {
+      "tier_1": 171,
+      "tier_2": 4030,
+      "tier_3": 161,
+      "tier_4": 3625
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "FRTFQ4-01",
+    "product_name": "FERRITIN",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 15809,
+      "ctp": 4705
+    },
+    "tier_pricing": {
+      "tier_1": 188,
+      "tier_2": 4445,
+      "tier_3": 178,
+      "tier_4": 4000
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "TSHFQ4-01",
+    "product_name": "TSH",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 6418,
+      "ctp": 1910
+    },
+    "tier_pricing": {
+      "tier_1": 76,
+      "tier_2": 1805,
+      "tier_3": 72,
+      "tier_4": 1625
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "T3FQ4-01",
+    "product_name": "T3",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 6418,
+      "ctp": 1910
+    },
+    "tier_pricing": {
+      "tier_1": 76,
+      "tier_2": 1805,
+      "tier_3": 72,
+      "tier_4": 1625
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "T4FQ4-01",
+    "product_name": "T4",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 6418,
+      "ctp": 1910
+    },
+    "tier_pricing": {
+      "tier_1": 76,
+      "tier_2": 1805,
+      "tier_3": 72,
+      "tier_4": 1625
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "FT3FQ4-01",
+    "product_name": "F T3",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 9878,
+      "ctp": 2940
+    },
+    "tier_pricing": {
+      "tier_1": 118,
+      "tier_2": 2780,
+      "tier_3": 111,
+      "tier_4": 2500
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "FT4FQ4-01",
+    "product_name": "F T4",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 9878,
+      "ctp": 2940
+    },
+    "tier_pricing": {
+      "tier_1": 118,
+      "tier_2": 2780,
+      "tier_3": 111,
+      "tier_4": 2500
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "TIGFQ4-01",
+    "product_name": "Total IgE",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 19757,
+      "ctp": 5880
+    },
+    "tier_pricing": {
+      "tier_1": 235,
+      "tier_2": 5555,
+      "tier_3": 222,
+      "tier_4": 5000
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "RFFQ4-01",
+    "product_name": "RF",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 12852,
+      "ctp": 3825
+    },
+    "tier_pricing": {
+      "tier_1": 153,
+      "tier_2": 3610,
+      "tier_3": 144,
+      "tier_4": 3250
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "HBAFQ4-01",
+    "product_name": "Hemoglobin Alc",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 13843,
+      "ctp": 4120
+    },
+    "tier_pricing": {
+      "tier_1": 165,
+      "tier_2": 3890,
+      "tier_3": 156,
+      "tier_4": 3500
+    }
+  },
+  {
+    "category": "FloQuantReagents",
+    "sub_category": "FloQuantReagents",
+    "product_code": "ASOFQ4-01",
+    "product_name": "ASO",
+    "pack_size": "25",
+    "pricing": {
+      "mrp": 14818,
+      "ctp": 4410
+    },
+    "tier_pricing": {
+      "tier_1": 176,
+      "tier_2": 4165,
+      "tier_3": 167,
+      "tier_4": 3750
+    }
+  },
+  {
+    "category": "ClotQuant2/4Reagents",
+    "sub_category": "ClotQuant2/4Reagents",
+    "product_code": "PTLCOA-03",
+    "product_name": "PROTHROMBIN TIME",
+    "pack_size": "10 x 2",
+    "pricing": {
+      "mrp": 6040,
+      "ctp": 2249
+    },
+    "tier_pricing": {
+      "tier_1": 1799,
+      "tier_2": 1529,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ClotQuant2/4Reagents",
+    "sub_category": "ClotQuant2/4Reagents",
+    "product_code": "CSNCNC-01",
+    "product_name": "Coagulation Control Sera (Normal)",
+    "pack_size": "10 x 1",
+    "pricing": {
+      "mrp": 30240,
+      "ctp": 13500
+    },
+    "tier_pricing": {
+      "tier_1": 12420,
+      "tier_2": 11475,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ClotQuant2/4Reagents",
+    "sub_category": "ClotQuant2/4Reagents",
+    "product_code": "APTCOA-03",
+    "product_name": "Activated Prothrombin Time (FSR)",
+    "pack_size": "10 x 2",
+    "pricing": {
+      "mrp": 8170,
+      "ctp": 3040
+    },
+    "tier_pricing": {
+      "tier_1": 2432,
+      "tier_2": 2067,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ClotQuant2/4Reagents",
+    "sub_category": "ClotQuant2/4Reagents",
+    "product_code": "CLLCOA-02",
+    "product_name": "CALCIUM CHLORIDE",
+    "pack_size": "25 ml",
+    "pricing": {
+      "mrp": 8570,
+      "ctp": 3188
+    },
+    "tier_pricing": {
+      "tier_1": 2550,
+      "tier_2": 2168,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "STAELC-02",
+    "product_name": "STD A",
+    "pack_size": "6 x 250 ml",
+    "pricing": {
+      "mrp": 19940,
+      "ctp": 11128
+    },
+    "tier_pricing": {
+      "tier_1": 8902,
+      "tier_2": 7567,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "STBELC-02",
+    "product_name": "STD B",
+    "pack_size": "2 x 250 ml",
+    "pricing": {
+      "mrp": 6000,
+      "ctp": 3349
+    },
+    "tier_pricing": {
+      "tier_1": 2679,
+      "tier_2": 2277,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "CLNELC-02",
+    "product_name": "CLEANING SOLUTION",
+    "pack_size": "1 x 110 ml",
+    "pricing": {
+      "mrp": 5730,
+      "ctp": 3198
+    },
+    "tier_pricing": {
+      "tier_1": 2558,
+      "tier_2": 2174,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "DEPELC-02",
+    "product_name": "Electrode Deprotein. Washing Solution",
+    "pack_size": "1 x 110 ml",
+    "pricing": {
+      "mrp": 3620,
+      "ctp": 2020
+    },
+    "tier_pricing": {
+      "tier_1": 1616,
+      "tier_2": 1373,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "ACTELC-02",
+    "product_name": "ACTIVATING SOLUTION",
+    "pack_size": "1 x 110 ml",
+    "pricing": {
+      "mrp": 5730,
+      "ctp": 3198
+    },
+    "tier_pricing": {
+      "tier_1": 2558,
+      "tier_2": 2174,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "QCSELC-02",
+    "product_name": "QC SOLUTION",
+    "pack_size": "1 x 110 ml",
+    "pricing": {
+      "mrp": 3650,
+      "ctp": 2039
+    },
+    "tier_pricing": {
+      "tier_1": 1631,
+      "tier_2": 1386,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "EISELC-02",
+    "product_name": "ELECTRODE INTERNAL SOLUTION",
+    "pack_size": "1 x 3 ml",
+    "pricing": {
+      "mrp": 2660,
+      "ctp": 1483
+    },
+    "tier_pricing": {
+      "tier_1": 1186,
+      "tier_2": 1008,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "QuantilyteReagents",
+    "sub_category": "QuantilyteReagents",
+    "product_code": "REFELC-02",
+    "product_name": "REFERENCE ELECTRODE INTERNAL SOLUTION",
+    "pack_size": "1 x 10 ml",
+    "pricing": {
+      "mrp": 3650,
+      "ctp": 2039
+    },
+    "tier_pricing": {
+      "tier_1": 1631,
+      "tier_2": 1386,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "3 Part Hematology Reagents",
+    "sub_category": "3 Part Hematology Reagents",
+    "product_code": "BDTCCR-10",
+    "product_name": "Blood Diluent",
+    "pack_size": "20 L",
+    "pricing": {
+      "mrp": 7910,
+      "ctp": 3750
+    },
+    "tier_pricing": {
+      "tier_1": 3250,
+      "tier_2": 2900,
+      "tier_3": 2700,
+      "tier_4": 2600
+    }
+  },
+  {
+    "category": "3 Part Hematology Reagents",
+    "sub_category": "3 Part Hematology Reagents",
+    "product_code": "CLYCCR-09",
+    "product_name": "Cell Lyse",
+    "pack_size": "500 mL",
+    "pricing": {
+      "mrp": 7910,
+      "ctp": 3750
+    },
+    "tier_pricing": {
+      "tier_1": 3250,
+      "tier_2": 2900,
+      "tier_3": 2700,
+      "tier_4": 2600
+    }
+  },
+  {
+    "category": "3 Part Hematology Reagents",
+    "sub_category": "3 Part Hematology Reagents",
+    "product_code": "CLZCCR-06",
+    "product_name": "Rinse",
+    "pack_size": "10 L",
+    "pricing": {
+      "mrp": 7600,
+      "ctp": 3650
+    },
+    "tier_pricing": {
+      "tier_1": 3150,
+      "tier_2": 2800,
+      "tier_3": 2600,
+      "tier_4": 2500
+    }
+  },
+  {
+    "category": "3 Part Hematology Reagents",
+    "sub_category": "3 Part Hematology Reagents",
+    "product_code": "PBCCCR-01",
+    "product_name": "Probe Cleaner",
+    "pack_size": "50 mL",
+    "pricing": {
+      "mrp": 2750,
+      "ctp": 1200
+    },
+    "tier_pricing": {
+      "tier_1": 1100,
+      "tier_2": 1000,
+      "tier_3": 900,
+      "tier_4": 870
+    }
+  },
+  {
+    "category": "3 Part Hematology Reagents",
+    "sub_category": "3 Part Hematology Reagents",
+    "product_code": "EZCCCR-01",
+    "product_name": "Enz Cleaner",
+    "pack_size": "70 mL",
+    "pricing": {
+      "mrp": 2990,
+      "ctp": 1300
+    },
+    "tier_pricing": {
+      "tier_1": 1200,
+      "tier_2": 1100,
+      "tier_3": 1000,
+      "tier_4": 944
+    }
+  },
+  {
+    "category": "CelQuant 3 Aspire Reagents",
+    "sub_category": "CelQuant 3 Aspire Reagents",
+    "product_code": "BDTCCR-11",
+    "product_name": "Blood Diluent",
+    "pack_size": "20 L",
+    "pricing": {
+      "mrp": 7910,
+      "ctp": 3750
+    },
+    "tier_pricing": {
+      "tier_1": 3250,
+      "tier_2": 2900,
+      "tier_3": 2700,
+      "tier_4": 2600
+    }
+  },
+  {
+    "category": "CelQuant 3 Aspire Reagents",
+    "sub_category": "CelQuant 3 Aspire Reagents",
+    "product_code": "CLYCCR-10",
+    "product_name": "Cell Lyse",
+    "pack_size": "500 mL",
+    "pricing": {
+      "mrp": 7910,
+      "ctp": 3750
+    },
+    "tier_pricing": {
+      "tier_1": 3250,
+      "tier_2": 2900,
+      "tier_3": 2700,
+      "tier_4": 2600
+    }
+  },
+  {
+    "category": "CelQuant 3 Aspire Reagents",
+    "sub_category": "CelQuant 3 Aspire Reagents",
+    "product_code": "CLZCCR-09",
+    "product_name": "Rinse",
+    "pack_size": "10 L",
+    "pricing": {
+      "mrp": 7600,
+      "ctp": 3650
+    },
+    "tier_pricing": {
+      "tier_1": 3150,
+      "tier_2": 2800,
+      "tier_3": 2600,
+      "tier_4": 2500
+    }
+  },
+  {
+    "category": "CelQuant 3 Aspire Reagents",
+    "sub_category": "CelQuant 3 Aspire Reagents",
+    "product_code": "CLZCCR-08",
+    "product_name": "Rinse",
+    "pack_size": "5 L",
+    "pricing": {
+      "mrp": 6000,
+      "ctp": 2700
+    },
+    "tier_pricing": {
+      "tier_1": 2200,
+      "tier_2": 1850,
+      "tier_3": 1650,
+      "tier_4": 1550
+    }
+  },
+  {
+    "category": "CelQuant 3 Aspire Reagents",
+    "sub_category": "CelQuant 3 Aspire Reagents",
+    "product_code": "PBCCCR-10",
+    "product_name": "Probe Cleaner",
+    "pack_size": "50 mL",
+    "pricing": {
+      "mrp": 2750,
+      "ctp": 1200
+    },
+    "tier_pricing": {
+      "tier_1": 1100,
+      "tier_2": 1000,
+      "tier_3": 900,
+      "tier_4": 870
+    }
+  },
+  {
+    "category": "CelQuant 3 Aspire Reagents",
+    "sub_category": "CelQuant 3 Aspire Reagents",
+    "product_code": "EZCCCR-03",
+    "product_name": "Enz Cleaner",
+    "pack_size": "70 mL",
+    "pricing": {
+      "mrp": 2990,
+      "ctp": 1300
+    },
+    "tier_pricing": {
+      "tier_1": 1200,
+      "tier_2": 1100,
+      "tier_3": 1000,
+      "tier_4": 944
+    }
+  },
+  {
+    "category": "CelQuant 3i Reagents",
+    "sub_category": "CelQuant 3i Reagents",
+    "product_code": "BDTCCR-02",
+    "product_name": "Diluent",
+    "pack_size": "20 L",
+    "pricing": {
+      "mrp": 10010,
+      "ctp": 4470
+    },
+    "tier_pricing": {
+      "tier_1": 4150,
+      "tier_2": 3497,
+      "tier_3": 3300,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 3i Reagents",
+    "sub_category": "CelQuant 3i Reagents",
+    "product_code": "CLYCCR-03",
+    "product_name": "Lyse",
+    "pack_size": "500 mL",
+    "pricing": {
+      "mrp": 15750,
+      "ctp": 7030
+    },
+    "tier_pricing": {
+      "tier_1": 6350,
+      "tier_2": 5500,
+      "tier_3": 5000,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "BDFCCR-02",
+    "product_name": "Diluent (5PDA) - Sample dilution, rinsing and sheath formation",
+    "pack_size": "20 L",
+    "pricing": {
+      "mrp": 6720,
+      "ctp": 1700
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "FBHCCR-01",
+    "product_name": "FBH Lyse - Dissolve RBCs, platelets, combined with hemoglobin and remove cell membrane of WBCs (exclude basophil)",
+    "pack_size": "500 mL",
+    "pricing": {
+      "mrp": 25200,
+      "ctp": 6375
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "FDOCCR-02",
+    "product_name": "FDOI Lyse - Staining of WBCs and firming reagent",
+    "pack_size": "500 mL",
+    "pricing": {
+      "mrp": 6050,
+      "ctp": 1530
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "FDTCCR-02",
+    "product_name": "FDTI Lyse - Dissolve RBCs and specialize different types of WBCs",
+    "pack_size": "200 mL",
+    "pricing": {
+      "mrp": 7800,
+      "ctp": 1972
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "DETCCR-05",
+    "product_name": "CelQuant-5 Detergent",
+    "pack_size": "4 x 100 mL",
+    "pricing": {
+      "mrp": 9410,
+      "ctp": 2380
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "CRLCCR-02",
+    "product_name": "CONTROL LEVEL 1",
+    "pack_size": "2.5 mL",
+    "pricing": {
+      "mrp": 15830,
+      "ctp": 4005
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "CRNCCR-02",
+    "product_name": "CONTROL LEVEL 2",
+    "pack_size": "2.5 mL",
+    "pricing": {
+      "mrp": 15830,
+      "ctp": 4005
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CelQuant 5 plus Reagents",
+    "sub_category": "CelQuant 5+ Reagents",
+    "product_code": "CRHCCR-02",
+    "product_name": "CONTROL LEVEL 3",
+    "pack_size": "2.5 mL",
+    "pricing": {
+      "mrp": 15830,
+      "ctp": 4005
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "ALBFSR-01",
+    "product_name": "ALBUMIN",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "TPRFSR-01",
+    "product_name": "TOTAL PROTEIN",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "BILFSR-01",
+    "product_name": "BILIRUBIN (TOTAL & DIRECT)",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CAOFSR-01",
+    "product_name": "CALCIUM - OCPC",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "MTPFSR-01",
+    "product_name": "MICROPROTEIN",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "ALPFSR-01",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "4 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "ALPFSR-02",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "5 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CHDFSR-01",
+    "product_name": "CHLORIDE",
+    "pack_size": "2 x 25",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "DBLFSR-01",
+    "product_name": "DIRECT BILIRUBIN",
+    "pack_size": "4 x 25",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FluidStableReagents",
+    "sub_category": "FSR",
+    "product_code": "CLWFSR-01",
+    "product_name": "CELL WASH",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "ALPFDR-02",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "5 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GLUFDR-02",
+    "product_name": "GLUCOSE FDR",
+    "pack_size": "5 x 100",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GLUFDR-04",
+    "product_name": "GLUCOSE (With 2 Standards)",
+    "pack_size": "5 x 1000",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GOTFDR-02",
+    "product_name": "SGOT FDR",
+    "pack_size": "5 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "GPTFDR-02",
+    "product_name": "SGPT FDR",
+    "pack_size": "5 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "FreezeDriedReagents",
+    "sub_category": "FDR",
+    "product_code": "UREFDR-02",
+    "product_name": "UREA FDR",
+    "pack_size": "4 x 50",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CalibratorControl",
+    "sub_category": "SAA",
+    "product_code": "CRNCNC-01",
+    "product_name": "BioNorm",
+    "pack_size": "1 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CalibratorControl",
+    "sub_category": "SAA",
+    "product_code": "CRPCNC-01",
+    "product_name": "BioPath",
+    "pack_size": "1 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "CalibratorControl",
+    "sub_category": "SAA",
+    "product_code": "CALCNC-01",
+    "product_name": "Bio Cal",
+    "pack_size": "4 x 3",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "TurbidimetryImmunoAssay",
+    "sub_category": "TIA",
+    "product_code": "MALTIA-01",
+    "product_name": "Micro Albumin",
+    "pack_size": "1 x 40 / 1 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "TurbidimetryImmunoAssay",
+    "sub_category": "TIA",
+    "product_code": "CRPTIA-01",
+    "product_name": "CRP",
+    "pack_size": "1 x 40 / 1 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "TurbidimetryImmunoAssay",
+    "sub_category": "TIA",
+    "product_code": "HBATIA-01",
+    "product_name": "HbA1c",
+    "pack_size": "2 x 15 / 2 x 5 / 2 x 50 / 4 x 0.5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "TurbidimetryImmunoAssay",
+    "sub_category": "TIA",
+    "product_code": "HBATIA-02",
+    "product_name": "HbA1c",
+    "pack_size": "1 x 15 / 1 x 5 / 2 x 25 / 4 x 0.5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "TurbidimetryImmunoAssay",
+    "sub_category": "TIA",
+    "product_code": "ASOLIT-01",
+    "product_name": "ASO",
+    "pack_size": "1 x 40 / 1 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "TurbidimetryImmunoAssay",
+    "sub_category": "TIA",
+    "product_code": "CRPLIT-01",
+    "product_name": "CRP",
+    "pack_size": "1 x 40 / 1 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "TurbidimetryImmunoAssay",
+    "sub_category": "TIA",
+    "product_code": "RHFLIT-01",
+    "product_name": "RF",
+    "pack_size": "1 x 40 / 1 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ProvisoNephelometry",
+    "sub_category": "PRV",
+    "product_code": "MALPRV-01",
+    "product_name": "MicroAlbumin",
+    "pack_size": "25 Tests",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ProvisoNephelometry",
+    "sub_category": "PRV",
+    "product_code": "HBAPRV-01",
+    "product_name": "HbA1c",
+    "pack_size": "25 Tests",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ProvisoNephelometry",
+    "sub_category": "PRV",
+    "product_code": "RHFPRV-01",
+    "product_name": "RF",
+    "pack_size": "25 Tests",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ProvisoNephelometry",
+    "sub_category": "PRV",
+    "product_code": "ASOPRV-01",
+    "product_name": "ASO",
+    "pack_size": "25 Tests",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ProvisoNephelometry",
+    "sub_category": "PRV",
+    "product_code": "FRTPRV-01",
+    "product_name": "Ferritin",
+    "pack_size": "25 Tests",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ProvisoNephelometry",
+    "sub_category": "PRV",
+    "product_code": "CRPPRV-01",
+    "product_name": "CRP",
+    "pack_size": "25 Tests",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "ProvisoNephelometry",
+    "sub_category": "PRV",
+    "product_code": "DDRPRV-01",
+    "product_name": "D-Dimer",
+    "pack_size": "25 Tests",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "AMYMBS-01",
+    "product_name": "AMYLASE",
+    "pack_size": "4 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "ALPMBS-01",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "4 x 15",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "CAAMBS-01",
+    "product_name": "CALCIUM (A)",
+    "pack_size": "4 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "CKNMBS-01",
+    "product_name": "CREATINE KINASE NAC",
+    "pack_size": "2 x 20 / 2 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "CKMMBS-01",
+    "product_name": "CREATINE KINASE MB",
+    "pack_size": "2 x 20 / 2 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "CHDMBS-01",
+    "product_name": "CHLORIDE",
+    "pack_size": "4 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "GGTMBS-01",
+    "product_name": "GAMMA GLUTAMYL TRANSFERASE",
+    "pack_size": "1 x 20 / 1 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "LDHMBS-01",
+    "product_name": "LACTATE DEHYDROGENASE",
+    "pack_size": "1 x 20 / 1 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "MAGMBS-01",
+    "product_name": "MAGNESIUM",
+    "pack_size": "4 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "PHOMBS-01",
+    "product_name": "PHOSPHORUS",
+    "pack_size": "4 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "MTPMBS-01",
+    "product_name": "MICROPROTEIN",
+    "pack_size": "4 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "TRGMBS-01",
+    "product_name": "TRIGLYCERIDE",
+    "pack_size": "6 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "URCMBS-01",
+    "product_name": "URIC ACID",
+    "pack_size": "4 x 15",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "MALMBS-01",
+    "product_name": "Micro Albumin",
+    "pack_size": "2 x 20 / 2 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "CRPMBS-01",
+    "product_name": "CRP",
+    "pack_size": "2 x 20 / 2 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "LIPMBS-01",
+    "product_name": "LIPASE",
+    "pack_size": "1 x 20 / 1 x 12",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "GPTMBS-01",
+    "product_name": "ALAT (GPT)",
+    "pack_size": "6 x 20 / 6 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "GOTMBS-01",
+    "product_name": "ASAT (GOT)",
+    "pack_size": "6 x 20 / 6 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "BITMBS-01",
+    "product_name": "BILIRUBIN TOTAL",
+    "pack_size": "5 x 15 / 5 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "BIDMBS-01",
+    "product_name": "BILIRUBIN DIRECT",
+    "pack_size": "5 x 15 / 5 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "CREMBS-01",
+    "product_name": "CREATININE",
+    "pack_size": "5 x 15 / 5 x 15",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "CHOMBS-01",
+    "product_name": "CHOLESTEROL",
+    "pack_size": "6 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "HDLMBS-01",
+    "product_name": "HDL CHOLESTEROL (Direct)",
+    "pack_size": "2 x 18 / 2 x 6",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "LDLMBS-01",
+    "product_name": "LDL CHOLESTEROL (Direct)",
+    "pack_size": "1 x 18 / 1 x 6",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "GLUMBS-01",
+    "product_name": "GLUCOSE",
+    "pack_size": "10 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "UREMBS-01",
+    "product_name": "UREA",
+    "pack_size": "6 x 20 / 6 x 5",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "ALBMBS-01",
+    "product_name": "ALBUMIN",
+    "pack_size": "6 x 20",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantBSReagents",
+    "sub_category": "BS120_200",
+    "product_code": "TPRMBS-01",
+    "product_name": "TOTAL PROTEIN",
+    "pack_size": "6 x 15",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "ALBERS-01",
+    "product_name": "ALBUMIN",
+    "pack_size": "10 x 44",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "ALPERS-01",
+    "product_name": "ALKALINE PHOSPHATASE",
+    "pack_size": "2 x 44 / 2 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "AMYERS-01",
+    "product_name": "AMYLASE",
+    "pack_size": "5 x 22",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "BIDERS-01",
+    "product_name": "BILIRUBIN DIRECT (DCA)",
+    "pack_size": "6 x 44 / 3 x 22",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "BITERS-01",
+    "product_name": "BILIRUBIN TOTAL (DCA)",
+    "pack_size": "6 x 44 / 3 x 22",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "CAAERS-01",
+    "product_name": "CALCIUM (A)",
+    "pack_size": "10 x 12",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "CHDERS-01",
+    "product_name": "CHLORIDE",
+    "pack_size": "10 x 12",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "CHOERS-01",
+    "product_name": "CHOLESTEROL",
+    "pack_size": "10 x 44",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "CKMERS-01",
+    "product_name": "CREATINE KINASE MB",
+    "pack_size": "2 x 44 / 2 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "CKNERS-01",
+    "product_name": "CREATINE KINASE NAC",
+    "pack_size": "2 x 44 / 2 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "CREERS-01",
+    "product_name": "CREATININE",
+    "pack_size": "5 x 44 / 5 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "GGTERS-01",
+    "product_name": "GAMMA GLUTAMYL TRANSFERASE",
+    "pack_size": "2 x 44 / 2 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "GLUERS-01",
+    "product_name": "GLUCOSE",
+    "pack_size": "10 x 44",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "GOTERS-01",
+    "product_name": "ASAT (GOT)",
+    "pack_size": "6 x 44 / 3 x 22",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "GPTERS-01",
+    "product_name": "ALAT (GPT)",
+    "pack_size": "6 x 44 / 3 x 22",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "LDHERS-01",
+    "product_name": "LDH-P",
+    "pack_size": "2 x 44 / 2 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "LIPERS-01",
+    "product_name": "LIPASE",
+    "pack_size": "2 x 44 / 2 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "MAGERS-01",
+    "product_name": "MAGNESIUM",
+    "pack_size": "2 x 44",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "MTPERS-01",
+    "product_name": "MICROPROTEIN",
+    "pack_size": "10 x 12",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "PHOERS-01",
+    "product_name": "PHOSPHORUS",
+    "pack_size": "10 x 12",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "TPRERS-01",
+    "product_name": "TOTAL PROTEIN",
+    "pack_size": "10 x 44",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "TRGERS-01",
+    "product_name": "TRIGLYCERIDE",
+    "pack_size": "5 x 44 / 5 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "URCERS-01",
+    "product_name": "URIC ACID",
+    "pack_size": "5 x 44 / 5 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "UREERS-01",
+    "product_name": "UREA",
+    "pack_size": "5 x 44 / 5 x 11",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "HDLERS-01",
+    "product_name": "HDL-C Direct",
+    "pack_size": "4 x 30 / 4 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "LDLERS-01",
+    "product_name": "LDL-C Direct",
+    "pack_size": "2 x 30 / 2 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "CRPERS-01",
+    "product_name": "CRP",
+    "pack_size": "2 x 40 / 2 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantERReagents",
+    "sub_category": "ER",
+    "product_code": "MALERS-01",
+    "product_name": "Microalbumin",
+    "pack_size": "2 x 30 / 2 x 10",
+    "pricing": {
+      "mrp": null,
+      "ctp": null
+    },
+    "tier_pricing": {
+      "tier_1": null,
+      "tier_2": null,
+      "tier_3": null,
+      "tier_4": null
+    }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "BC3BDT-01",
+    "product_name": "BC3 Diluent",
+    "pack_size": "20 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "BC3CLY-01",
+    "product_name": "BC3 Lyse",
+    "pack_size": "500 ml",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "BC3RNS-02",
+    "product_name": "BC3 Rinse",
+    "pack_size": "20 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "NHKBDT-01",
+    "product_name": "NK Diluent",
+    "pack_size": "20 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "NHKCLY-01",
+    "product_name": "NK Lyse",
+    "pack_size": "500 ml",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "NHKRNS-01",
+    "product_name": "NK Rinse",
+    "pack_size": "10 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "NHKCLS-01",
+    "product_name": "NK Cleaning Solution",
+    "pack_size": "5 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "SYSBDT-01",
+    "product_name": "SYS Diluent",
+    "pack_size": "20 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "SYSWHL-01",
+    "product_name": "WH Lyse (SYS)",
+    "pack_size": "500 ml",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "SYSPRC-01",
+    "product_name": "SYS Probe Cleaner",
+    "pack_size": "50 ml",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "ERMBDT-01",
+    "product_name": "ERMA Diluent",
+    "pack_size": "20 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "ERMCLY-01",
+    "product_name": "ERMA Lyse",
+    "pack_size": "500 ml",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "ERMCLS-01",
+    "product_name": "ERMA Cleaning Solution",
+    "pack_size": "5 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "HRBBDT-02",
+    "product_name": "Horiba Diluent",
+    "pack_size": "20 L",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "HRBCLY-01",
+    "product_name": "Horiba Lyse",
+    "pack_size": "500 ml",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  },
+  {
+    "category": "AirQuantHematologyReagents",
+    "sub_category": "Hematology",
+    "product_code": "HRBCLS-01",
+    "product_name": "Horiba Cleaning Solution",
+    "pack_size": "1000 ml",
+    "pricing": { "mrp": null, "ctp": null },
+    "tier_pricing": { "tier_1": null, "tier_2": null, "tier_3": null, "tier_4": null }
+  }
+]

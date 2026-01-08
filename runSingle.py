@@ -1,0 +1,739 @@
+#!/usr/bin/env python3
+# run_realtime.py
+"""
+Production-ready real-time scraper + relevancy pipeline.
+
+Features:
+ - Playwright-based scraping (headless)
+ - ML relevancy (joblib model)
+ - Keyword matcher (existing Matcher)
+ - Global relevancy (global_relevancy.predict) -> stored in gem_tenders + Main_Relevency
+ - Batched upserts to gem_tenders and batched inserts to Main_Relevency
+ - CSV snapshots
+ - Graceful shutdown
+"""
+
+import os
+
+# Set environment variables to prevent segmentation faults caused by OpenMP/MKL conflicts
+# This must be done BEFORE importing numpy/torch/pandas
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+os.environ["OPENBLAS_NUM_THREADS"] = "1"
+os.environ["TOKENIZERS_PARALLELISM"] = "false"
+
+import asyncio
+import json
+import os
+import re
+import signal
+import sys
+import time
+import faulthandler
+
+faulthandler.enable()
+
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
+from typing import List, Tuple, Dict, Any, Optional
+
+import mysql.connector
+import pandas as pd
+from playwright.async_api import async_playwright
+
+# ---------------------------
+# CONFIG (tweak as necessary)
+# ---------------------------
+BASE_URL = "https://bidplus.gem.gov.in"
+QUEUE_MAXSIZE = 20000
+BATCH_SIZE = 10
+BATCH_TIMEOUT = 5.0  # seconds
+CSV_SNAPSHOT_EVERY = 600  # seconds
+LOG_FILE = "realtime_scraper.log"
+
+# ThreadPool for DB operations (use multiple threads for parallel writes)
+DB_WORKER_THREADS = int(os.getenv("DB_WORKER_THREADS", "6"))
+
+# DB config (override via env vars if you like)
+DB_CONFIG = {
+    "host": os.getenv("DB_HOST", "localhost"),
+    "user": os.getenv("DB_USER", "root"),
+    "password": os.getenv("DB_PASSWORD", ""),
+    "database": os.getenv("DB_NAME", "tender_automation_with_ai"),
+    "autocommit": False,
+    "charset": "utf8mb4",
+    "use_unicode": True,
+    "use_pure": True,  # Force pure Python implementation to avoid C-extension conflicts
+}
+
+# Model / file paths (allow overrides)
+MODEL_FILE = os.getenv("MODEL_FILE", "data/processed/relevancy_model.pkl")
+VECT_FILE = os.getenv("VECT_FILE", "data/processed/vectorizer.pkl")
+GLOBAL_RELEVANCY_DIR = os.path.join(os.path.dirname(__file__), "relevency", "scripts")
+
+# Logging
+import logging
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s [%(levelname)s] %(message)s",
+    handlers=[
+        logging.StreamHandler(sys.stdout),
+        logging.FileHandler(LOG_FILE, encoding="utf-8"),
+    ],
+)
+logger = logging.getLogger("realtime")
+
+# ---------------------------
+# Load ML relevance model (joblib)
+# ---------------------------
+import joblib
+
+try:
+    model = joblib.load(MODEL_FILE)
+    vectorizer = joblib.load(VECT_FILE)
+    logger.info("Loaded ML relevancy model and vectorizer.")
+except Exception:
+    logger.exception("Failed to load ML model or vectorizer. Exiting.")
+    raise
+
+
+def clean_text(txt: Optional[str]) -> str:
+    if txt is None:
+        return ""
+    txt = str(txt).lower()
+    txt = re.sub(r"[^a-z0-9\s/-]", " ", txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt
+
+
+def predict_relevance(text: str) -> Tuple[int, float]:
+    """Return (pred_label, probability_of_positive)."""
+    clean = clean_text(text)
+    vec = vectorizer.transform([clean])
+    pred = int(model.predict(vec)[0])
+    proba = float(model.predict_proba(vec)[0][1])
+    return pred, proba
+
+
+# ---------------------------
+# Keyword MATCHER (existing)
+# ---------------------------
+from app.matching.datastore import KeywordStore
+from app.matching.matcher import Matcher
+
+BACKEND_DIR = os.path.join(os.path.dirname(__file__), "app")
+DATA_DIR = os.path.join(BACKEND_DIR, "data")
+DIAGNOSTIC_CSV = os.path.join(DATA_DIR, "keywords_diagnostic.csv")
+ENDO_CSV = os.path.join(DATA_DIR, "keywords_endo.csv")
+OVERALL_CSV = os.path.join(DATA_DIR, "keywords_sheet1.csv")
+
+STORE = KeywordStore()
+if os.path.exists(DIAGNOSTIC_CSV):
+    try:
+        STORE.load_csv(DIAGNOSTIC_CSV, category="Diagnostic")
+        logger.info(f"Loaded Diagnostic keywords: {DIAGNOSTIC_CSV}")
+    except Exception:
+        logger.exception("Failed to load Diagnostic CSV.")
+else:
+    logger.warning(f"Diagnostic CSV not found at {DIAGNOSTIC_CSV}")
+
+if os.path.exists(ENDO_CSV):
+    try:
+        STORE.load_csv(ENDO_CSV, category="Endo")
+        logger.info(f"Loaded Endo keywords: {ENDO_CSV}")
+    except Exception:
+        logger.exception("Failed to load Endo CSV.")
+else:
+    logger.warning(f"Endo CSV not found at {ENDO_CSV}")
+
+if os.path.exists(OVERALL_CSV):
+    try:
+        STORE.load_csv(OVERALL_CSV, category="Overall")
+        logger.info(f"Loaded Overall keywords: {OVERALL_CSV}")
+    except Exception:
+        logger.exception("Failed to load Overall CSV.")
+else:
+    logger.warning(f"Overall CSV not found at {OVERALL_CSV}")
+
+MATCHER = Matcher(STORE)
+logger.info("Matcher initialized with loaded KeywordStore.")
+
+# ---------------------------
+# Load global_relevancy.predict
+# ---------------------------
+# Ensure the directory is on sys.path so import works
+if GLOBAL_RELEVANCY_DIR not in sys.path:
+    sys.path.append(GLOBAL_RELEVANCY_DIR)
+
+try:
+    from global_relevancy import predict as global_predict  # type: ignore
+
+    logger.info("Loaded global_relevancy.predict successfully.")
+except Exception:
+    logger.exception("Failed to import global_relevancy.predict. Exiting.")
+    raise
+
+# ---------------------------
+# SQL - Extended UPSERT for gem_tenders (new columns appended)
+# Order must match tuples appended to rows
+# ---------------------------
+UPSERT_SQL = """
+INSERT INTO gem_tenders
+  (page_no, bid_number, detail_url, items, quantity, department, start_date, end_date,
+   relevance, relevance_score, match_count, match_relevency, matches, matches_status,
+   relevency_result, main_relevency_score, dept)
+VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)
+ON DUPLICATE KEY UPDATE
+  page_no = VALUES(page_no),
+  detail_url = VALUES(detail_url),
+  quantity = VALUES(quantity),
+  department = VALUES(department),
+  start_date = VALUES(start_date),
+  end_date = VALUES(end_date),
+  relevance = VALUES(relevance),
+  relevance_score = VALUES(relevance_score),
+  match_count = VALUES(match_count),
+  match_relevency = VALUES(match_relevency),
+  matches = VALUES(matches),
+  matches_status = VALUES(matches_status),
+  relevency_result = VALUES(relevency_result),
+  main_relevency_score = VALUES(main_relevency_score),
+  dept = VALUES(dept)
+;
+"""
+
+# SQL for inserting into Main_Relevency (batched)
+MAIN_RELEVANCY_INSERT_SQL = """
+INSERT INTO Main_Relevency
+  (bid_number, query, detected_category, relevancy_score, relevant, best_match, top_matches)
+VALUES (%s, %s, %s, %s, %s, %s, %s)
+"""
+
+# ---------------------------
+# GLOBALS
+# ---------------------------
+SHUTDOWN = False
+
+
+# ---------------------------
+# DB CONNECTION HELPERS
+# ---------------------------
+def db_connect():
+    # create new connection per thread
+    return mysql.connector.connect(**DB_CONFIG)
+
+
+def db_execute_many_upsert(rows: List[Tuple[Any, ...]]) -> int:
+    """Execute UPSERTs into gem_tenders. Returns number of rows processed."""
+    if not rows:
+        return 0
+    conn = db_connect()
+    cur = conn.cursor()
+    try:
+        cur.executemany(UPSERT_SQL, rows)
+        conn.commit()
+        return len(rows)
+    except Exception:
+        conn.rollback()
+        logger.exception("db_execute_many_upsert failed.")
+        raise
+    finally:
+        cur.close()
+        conn.close()
+
+
+def db_insert_main_relevancy(rows: List[Tuple[Any, ...]]) -> int:
+    """Insert rows into Main_Relevency (bid_number, query, detected_category, relevancy_score, relevant, best_match, top_matches)."""
+    if not rows:
+        return 0
+    conn = db_connect()
+    cur = conn.cursor()
+    try:
+        if rows:
+            logger.info(f"Attempting to insert {len(rows)} rows into Main_Relevency...")
+        cur.executemany(MAIN_RELEVANCY_INSERT_SQL, rows)
+        conn.commit()
+        if rows:
+            logger.info(f"Successfully inserted {len(rows)} rows into Main_Relevency.")
+        return len(rows)
+    except Exception as e:
+        conn.rollback()
+        logger.exception(f"db_insert_main_relevancy failed: {e}")
+        raise
+    finally:
+        cur.close()
+        conn.close()
+
+
+# ---------------------------
+# SCRAPER UTILITIES
+# ---------------------------
+async def apply_sorting(page):
+    logger.info("Applying sorting: Bid Start Date -> Latest")
+    dropdown_btn = await page.query_selector("#currentSort")
+    if dropdown_btn:
+        await dropdown_btn.click()
+        await asyncio.sleep(0.5)
+    sort_option = await page.query_selector("#Bid-Start-Date-Latest")
+    if sort_option:
+        await sort_option.click()
+        await asyncio.sleep(1.5)
+    else:
+        logger.warning("Sorting option not found.")
+
+
+async def extract_total_counts(page) -> Tuple[int, int]:
+    await page.goto(f"{BASE_URL}/all-bids", timeout=0, wait_until="networkidle")
+    await asyncio.sleep(1.5)
+    await apply_sorting(page)
+
+    total_records = 0
+    total_pages = 1
+
+    records_el = await page.query_selector("span.pos-bottom")
+    if records_el:
+        txt = await records_el.inner_text()
+        m = re.search(r"of\s+(\d+)\s+records", txt)
+        if m:
+            total_records = int(m.group(1))
+
+    last_page_el = await page.query_selector(
+        "#light-pagination a.page-link:nth-last-child(2)"
+    )
+    if last_page_el:
+        t = (await last_page_el.inner_text()).strip()
+        if t.isdigit():
+            total_pages = int(t)
+
+    return total_records, total_pages
+
+
+def safe_json_dumps(obj: Any) -> str:
+    try:
+        return json.dumps(obj, ensure_ascii=False)
+    except Exception:
+        try:
+            return json.dumps(str(obj), ensure_ascii=False)
+        except Exception:
+            return '""'
+
+
+async def scrape_single_page_to_rows(page, page_no: int):
+    """
+    Scrape visible cards on `page` and return:
+      - gem_rows: list of tuples matching UPSERT_SQL order
+      - main_rows: list of tuples matching MAIN_RELEVANCY_INSERT_SQL
+    """
+    # scroll a bit to ensure lazy elements load
+    for _ in range(3):
+        await page.mouse.wheel(0, 2000)
+        await asyncio.sleep(0.2)
+
+    cards = await page.query_selector_all("div.card")
+    gem_rows = []
+    main_rows = []
+
+    for c in cards:
+        try:
+            bid_link = await c.query_selector(".block_header a.bid_no_hover")
+            bid_no = (await bid_link.inner_text()).strip() if bid_link else ""
+            if not bid_no:
+                continue
+
+            detail_url = (
+                BASE_URL + "/" + (await bid_link.get_attribute("href")).lstrip("/")
+            )
+
+            item_el = await c.query_selector(".card-body .col-md-4 .row:nth-child(1) a")
+            items = (await item_el.inner_text()).strip() if item_el else ""
+
+            qty_el = await c.query_selector(".card-body .col-md-4 .row:nth-child(2)")
+            quantity = (
+                (await qty_el.inner_text()).replace("Quantity:", "").strip()
+                if qty_el
+                else ""
+            )
+
+            dept_el = await c.query_selector(".card-body .col-md-5 .row:nth-child(2)")
+            department = (await dept_el.inner_text()).strip() if dept_el else ""
+
+            start_el = await c.query_selector("span.start_date")
+            start_date = (await start_el.inner_text()).strip() if start_el else ""
+
+            end_el = await c.query_selector("span.end_date")
+            end_date = (await end_el.inner_text()).strip() if end_el else ""
+
+            # ---- AI relevance prediction (ML classifier) ----
+            try:
+                pred, score = predict_relevance(items)
+            except Exception:
+                logger.exception(
+                    "predict_relevance failed; defaulting to not relevant."
+                )
+                pred, score = 0, 0.0
+
+            # ---- KEYWORD MATCHER ----
+            try:
+                match_result = MATCHER.analyze(items, category_filter="all")
+            except Exception:
+                logger.exception(
+                    "Matcher analyze failed for items; falling back to no-matches."
+                )
+                match_result = {}
+
+            match_count = match_result.get(
+                "matched_count", len(match_result.get("matches", []))
+            )
+            match_relevency = match_result.get("score_pct", 0)  # 0-100
+            matches_list = match_result.get("matches", [])
+            try:
+                matches_json = safe_json_dumps(matches_list)
+            except Exception:
+                matches_json = safe_json_dumps(
+                    [
+                        {"phrase": m.get("phrase")}
+                        for m in matches_list
+                        if isinstance(m, dict)
+                    ]
+                )
+
+            matches_status = "Yes" if match_count > 0 else "No"
+
+            # ---- GLOBAL RELEVANCY (embedding + special models) ----
+            try:
+                g = global_predict(items, top_k=5)
+
+                # NEW OUTPUT FORMAT SUPPORT (results[])
+                query_result = {}
+                if isinstance(g, dict):
+                    results = g.get("results", [])
+                    if isinstance(results, list) and results:
+                        query_result = results[0]
+
+                global_score = float(query_result.get("relevancy_score", 0.0) or 0.0)
+                global_dept = query_result.get("detected_category") or ""
+
+                # relevancy flag derived from score
+                global_relevant = 1 if global_score > 0 else 0
+
+                best_match_json = safe_json_dumps(query_result.get("best_match", {}))
+                top_matches_json = safe_json_dumps(query_result.get("top_matches", []))
+            except Exception:
+                logger.exception("global_predict failed; setting defaults.")
+                g = {}
+                global_score = 0.0
+                global_relevant = 0
+                global_dept = ""
+                best_match_json = safe_json_dumps({})
+                top_matches_json = safe_json_dumps([])
+
+            # Build gem_tenders tuple (must match UPSERT_SQL order)
+            gem_row = (
+                page_no,
+                bid_no,
+                detail_url,
+                items,
+                quantity,
+                department,
+                start_date,
+                end_date,
+                pred,
+                score,
+                match_count,
+                match_relevency,
+                matches_json,
+                matches_status,
+                global_relevant,  # relevency_result
+                global_score,  # main_relevency_score
+                global_dept,  # dept
+            )
+            gem_rows.append(gem_row)
+
+            # Build Main_Relevency insert tuple:
+            main_row = (
+                bid_no,
+                items,
+                global_dept,
+                global_score,
+                global_relevant,
+                best_match_json,
+                top_matches_json,
+            )
+
+            main_rows.append(main_row)
+
+        except Exception:
+            logger.exception("Error scraping a card — skipping it.")
+            continue
+
+    return gem_rows, main_rows
+
+
+# ---------------------------
+# SCRAPER WORKER
+# ---------------------------
+# ---------------------------
+# SCRAPER WORKER
+# ---------------------------
+async def scraper_worker(queue: asyncio.Queue, search_query: str):
+    global SHUTDOWN
+    logger.info(f"Scraper starting with search query: '{search_query}'...")
+
+    # Playwright context options for production:
+    playwright_launch_args = {
+        "channel": "chrome",
+        "headless": True,
+        "args": [
+            "--disable-blink-features=AutomationControlled",
+            "--no-sandbox",
+            "--disable-setuid-sandbox",
+            "--disable-dev-shm-usage",
+        ],
+    }
+
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(**playwright_launch_args)
+        context = await browser.new_context()
+        page = await context.new_page()
+
+        try:
+            # 1. Go to All Bids
+            logger.info(f"Navigating to {BASE_URL}/all-bids ...")
+            await page.goto(
+                f"{BASE_URL}/all-bids", timeout=60000, wait_until="networkidle"
+            )
+            await asyncio.sleep(2)
+
+            # 2. Perform Search
+            search_input = await page.query_selector("#searchBid")
+            if search_input:
+                logger.info(f"Typing search query: {search_query}")
+                await search_input.fill(search_query)
+                await page.keyboard.press("Enter")
+                logger.info("Search submitted. Waiting for results...")
+                await asyncio.sleep(3)  # Wait for reload
+
+                # Check if specific 'No Record Found' exists or just proceed
+                # Usually GeM updates the list.
+            else:
+                logger.error("Search input box (#searchBid) not found!")
+                SHUTDOWN = True
+                return
+
+            # 3. Extract Counts (WITHOUT reloading)
+            # We skip extract_total_counts(page) because it does a goto() which clears search.
+            total_records = 0
+            total_pages = 1
+
+            records_el = await page.query_selector("span.pos-bottom")
+            if records_el:
+                txt = await records_el.inner_text()
+                m = re.search(r"of\s+(\d+)\s+records", txt)
+                if m:
+                    total_records = int(m.group(1))
+
+            last_page_el = await page.query_selector(
+                "#light-pagination a.page-link:nth-last-child(2)"
+            )
+            if last_page_el:
+                t = (await last_page_el.inner_text()).strip()
+                if t.isdigit():
+                    total_pages = int(t)
+
+            logger.info(
+                f"Found {total_records} records across {total_pages} pages for query '{search_query}'."
+            )
+
+            # 4. Scrape all resulting pages
+            page_no = 1
+            while page_no <= total_pages and not SHUTDOWN:
+                logger.info(f"Scraping page {page_no}...")
+                gem_rows, main_rows = await scrape_single_page_to_rows(page, page_no)
+
+                if not gem_rows:
+                    logger.warning("No rows extracted on this page.")
+
+                # Enqueue
+                for g_row, m_row in zip(gem_rows, main_rows):
+                    try:
+                        queue.put_nowait((g_row, m_row))
+                    except asyncio.QueueFull:
+                        await queue.put((g_row, m_row))
+
+                # Next page?
+                if page_no < total_pages:
+                    next_btn = await page.query_selector("#light-pagination a.next")
+                    if not next_btn:
+                        logger.info("No next button found, stopping.")
+                        break
+                    await next_btn.click()
+                    await asyncio.sleep(2)
+                    page_no += 1
+                else:
+                    break
+
+            logger.info("Scraping finished.")
+
+        except Exception:
+            logger.exception("Scraper encountered an error.")
+        finally:
+            # Signal shutdown to consumer
+            logger.info("Scraper worker done. Shutting down browser.")
+            await browser.close()
+            # Give consumer a moment to finish?
+            # We will let main handle the shutdown coordination or just set SHUTDOWN here if we want immediate stop
+            # But better to let the consumer drain.
+            # actually main loop waits for tasks. We can set SHUTDOWN = True slightly later or let consumer finish.
+            # For this script, once scraping is done, we basically want to finish.
+
+            # Wait until queue is empty to ensure consumer gets everything
+            while not queue.empty():
+                await asyncio.sleep(0.5)
+
+            # Now we can signal shutdown
+            SHUTDOWN = True
+
+
+# ---------------------------
+# DB CONSUMER (non-blocking; uses executor)
+# ---------------------------
+async def db_consumer(queue: asyncio.Queue, executor: ThreadPoolExecutor):
+    global SHUTDOWN
+    logger.info("DB consumer starting...")
+    buffer_gem: List[Tuple[Any, ...]] = []
+    buffer_main: List[Tuple[Any, ...]] = []
+    last_flush = time.time()
+
+    async def flush_buffers():
+        nonlocal buffer_gem, buffer_main, last_flush
+        gem_to_commit = buffer_gem
+        main_to_commit = buffer_main
+        buffer_gem = []
+        buffer_main = []
+
+        # run both DB operations in the thread pool concurrently
+        results = []
+        try:
+            loop = asyncio.get_event_loop()
+            tasks = []
+            if gem_to_commit:
+                tasks.append(
+                    loop.run_in_executor(
+                        executor, db_execute_many_upsert, gem_to_commit
+                    )
+                )
+            if main_to_commit:
+                tasks.append(
+                    loop.run_in_executor(
+                        executor, db_insert_main_relevancy, main_to_commit
+                    )
+                )
+            if tasks:
+                results = await asyncio.gather(*tasks, return_exceptions=True)
+
+                # handle exceptions in results
+                committed = 0
+                for r in results:
+                    if isinstance(r, Exception):
+                        logger.exception("DB worker raised an exception.")
+                    else:
+                        committed += int(r)
+                logger.info(f"DB: committed approx {committed} rows (gem + main).")
+        except Exception:
+            logger.exception("Exception while flushing buffers.")
+        finally:
+            last_flush = time.time()
+
+    # For single run, we might not need snapshots, but keeping logic is fine.
+
+    while not SHUTDOWN or not queue.empty():
+        # keep running if SHUTDOWN is True BUT queue still has items
+        try:
+            try:
+                # If shutdown is True, don't wait long
+                timeout = 1.0 if not SHUTDOWN else 0.1
+                item = await asyncio.wait_for(queue.get(), timeout=timeout)
+            except asyncio.TimeoutError:
+                item = None
+
+            if item:
+                gem_row, main_row = item
+                buffer_gem.append(gem_row)
+                buffer_main.append(main_row)
+                queue.task_done()
+
+            # flush conditions
+            if len(buffer_gem) >= BATCH_SIZE or len(buffer_main) >= BATCH_SIZE:
+                await flush_buffers()
+
+            if (time.time() - last_flush) >= BATCH_TIMEOUT and (
+                buffer_gem or buffer_main
+            ):
+                await flush_buffers()
+
+        except Exception:
+            logger.exception("DB consumer error.")
+            await asyncio.sleep(1)
+
+    # final flush
+    try:
+        if buffer_gem or buffer_main:
+            await flush_buffers()
+    except Exception:
+        logger.exception("Final DB flush failed.")
+
+    logger.info("DB consumer shutting down.")
+
+
+# ---------------------------
+# SIGNAL HANDLING
+# ---------------------------
+def handle_signal():
+    global SHUTDOWN
+    logger.info("Received stop signal — shutting down...")
+    SHUTDOWN = True
+
+
+# ---------------------------
+# MAIN
+# ---------------------------
+async def main():
+    # prompt user for input (this must be done before blocking loop)
+    # Use standard input
+    print("----------------------------------------------------------------")
+    search_query = input(
+        "Enter search keyword (e.g. Bid Number or Item Name): "
+    ).strip()
+    print(f"Starting scraper for query: {search_query}")
+    print("----------------------------------------------------------------")
+
+    if not search_query:
+        logger.warning("Empty search query provided. Exiting.")
+        return
+
+    queue = asyncio.Queue(maxsize=QUEUE_MAXSIZE)
+    executor = ThreadPoolExecutor(max_workers=DB_WORKER_THREADS)
+
+    scraper_task = asyncio.create_task(scraper_worker(queue, search_query=search_query))
+    consumer_task = asyncio.create_task(db_consumer(queue, executor))
+
+    await asyncio.gather(scraper_task, consumer_task)
+
+
+if __name__ == "__main__":
+    try:
+        # register signals
+        for sig in ("SIGINT", "SIGTERM"):
+            try:
+                asyncio.get_event_loop().add_signal_handler(
+                    getattr(signal, sig), handle_signal
+                )
+            except Exception:
+                pass
+
+        asyncio.run(main())
+    except KeyboardInterrupt:
+        handle_signal()
+        time.sleep(1)
+        logger.info("Shutdown requested via KeyboardInterrupt")

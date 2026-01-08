@@ -1,0 +1,450 @@
+2025-12-25 01:39:08,002 [INFO] Starting tender pipeline. workers=5 fetch_limit=20
+2025-12-25 01:39:08,148 [INFO] Fetched 20 pending tenders; scheduling up to 5 worker threads
+2025-12-25 01:39:08,149 [INFO] [W1] Starting job for GEM/2025/B/6986901
+2025-12-25 01:39:08,150 [INFO] [W2] Starting job for GEM/2025/B/6764699
+2025-12-25 01:39:08,152 [INFO] [W3] Starting job for GEM/2025/B/6972021
+2025-12-25 01:39:08,152 [INFO] [W1] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8697904
+2025-12-25 01:39:08,153 [INFO] [W2] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8444106
+2025-12-25 01:39:08,153 [INFO] [W4] Starting job for GEM/2025/B/6702914
+2025-12-25 01:39:08,154 [INFO] [W3] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8680491
+2025-12-25 01:39:08,155 [INFO] [W5] Starting job for GEM/2025/B/6977855
+2025-12-25 01:39:08,158 [INFO] [W4] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8373127
+2025-12-25 01:39:08,159 [INFO] [W5] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8687836
+2025-12-25 01:39:08,843 [INFO] [W5] Downloaded https://bidplus.gem.gov.in/showbidDocument/8687836 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5\GEM_2025_B_6977855.pdf (size=170687)
+2025-12-25 01:39:08,848 [INFO] [W3] Downloaded https://bidplus.gem.gov.in/showbidDocument/8680491 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3\GEM_2025_B_6972021.pdf (size=167229)
+2025-12-25 01:39:08,882 [INFO] [W5] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W5 --extract-workers 1
+2025-12-25 01:39:08,883 [INFO] [W3] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W3 --extract-workers 1
+2025-12-25 01:39:08,971 [INFO] [W2] Downloaded https://bidplus.gem.gov.in/showbidDocument/8444106 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2\GEM_2025_B_6764699.pdf (size=162600)
+2025-12-25 01:39:09,005 [INFO] [W2] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W2 --extract-workers 1
+2025-12-25 01:39:09,099 [INFO] [W1] Downloaded https://bidplus.gem.gov.in/showbidDocument/8697904 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_6986901.pdf (size=218953)
+2025-12-25 01:39:09,120 [INFO] [W1] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1 --extract-workers 1
+2025-12-25 01:39:09,164 [INFO] [W4] Downloaded https://bidplus.gem.gov.in/showbidDocument/8373127 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4\GEM_2025_B_6702914.pdf (size=458024)
+2025-12-25 01:39:09,202 [INFO] [W4] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W4 --extract-workers 1
+2025-12-25 01:39:22,648 [INFO] [W2] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:22,673 [INFO] DB saved for GEM/2025/B/6764699
+2025-12-25 01:39:22,676 [INFO] [W2] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6764699.pdf
+2025-12-25 01:39:22,676 [INFO] [W2] Completed job for GEM/2025/B/6764699 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6764699.json
+2025-12-25 01:39:22,678 [INFO] [W1] Starting job for GEM/2025/B/6973995
+2025-12-25 01:39:22,679 [INFO] Job finished: bid=GEM/2025/B/6764699 worker=2 status=True
+2025-12-25 01:39:22,684 [INFO] [W1] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8682937
+2025-12-25 01:39:22,869 [INFO] [W5] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:22,882 [INFO] DB saved for GEM/2025/B/6977855
+2025-12-25 01:39:22,883 [INFO] [W5] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6977855.pdf
+2025-12-25 01:39:22,884 [INFO] [W5] Completed job for GEM/2025/B/6977855 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6977855.json
+2025-12-25 01:39:22,885 [INFO] [W2] Starting job for GEM/2025/B/6977788
+2025-12-25 01:39:22,885 [INFO] Job finished: bid=GEM/2025/B/6977855 worker=5 status=True
+2025-12-25 01:39:22,886 [INFO] [W2] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8687755
+2025-12-25 01:39:23,102 [INFO] [W3] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:23,115 [INFO] DB saved for GEM/2025/B/6972021
+2025-12-25 01:39:23,117 [INFO] [W3] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6972021.pdf
+2025-12-25 01:39:23,117 [INFO] [W3] Completed job for GEM/2025/B/6972021 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6972021.json
+2025-12-25 01:39:23,118 [INFO] [W3] Starting job for GEM/2025/B/6978356
+2025-12-25 01:39:23,118 [INFO] Job finished: bid=GEM/2025/B/6972021 worker=3 status=True
+2025-12-25 01:39:23,120 [INFO] [W3] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8688421
+2025-12-25 01:39:23,359 [INFO] [W1] Downloaded https://bidplus.gem.gov.in/showbidDocument/8682937 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_6973995.pdf (size=186632)
+2025-12-25 01:39:23,385 [INFO] [W1] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1 --extract-workers 1
+2025-12-25 01:39:23,529 [INFO] [W2] Downloaded https://bidplus.gem.gov.in/showbidDocument/8687755 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2\GEM_2025_B_6977788.pdf (size=101478)
+2025-12-25 01:39:23,550 [INFO] [W2] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W2 --extract-workers 1
+2025-12-25 01:39:23,764 [INFO] [W3] Downloaded https://bidplus.gem.gov.in/showbidDocument/8688421 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3\GEM_2025_B_6978356.pdf (size=150304)
+2025-12-25 01:39:23,791 [INFO] [W3] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W3 --extract-workers 1
+2025-12-25 01:39:26,724 [INFO] [W1] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:26,739 [INFO] DB saved for GEM/2025/B/6986901
+2025-12-25 01:39:26,740 [INFO] [W1] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6986901.pdf
+2025-12-25 01:39:26,741 [INFO] [W1] Completed job for GEM/2025/B/6986901 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6986901.json
+2025-12-25 01:39:26,741 [INFO] [W4] Starting job for GEM/2025/B/7000293
+2025-12-25 01:39:26,742 [INFO] Job finished: bid=GEM/2025/B/6986901 worker=1 status=True
+2025-12-25 01:39:26,743 [INFO] [W4] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8712782
+2025-12-25 01:39:27,077 [ERROR] [W1] Extractor failed (rc=1). stdout:  stderr: 2025-12-25 01:39:25,371 INFO Extracting PDF files: D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1
+
+Processing PDFs:   0%|          | 0/2 [00:00<?, ?it/s]2025-12-25 01:39:26,776 ERROR Failed D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_6973995.pdf -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1\GEM_2025_B_6973995.json : [Errno 2] No such file or directory: 'D:\\Tender System\\TenderSystem - Copy\\TEMP_WORKERS\\pdf_W1\\GEM_2025_B_6973995.pdf'
+
+Processing PDFs:  50%|#####     | 1/2 [00:01<00:01,  1.33s/it]2025-12-25 01:39:26,777 ERROR Failed D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_6986901.pdf -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1\GEM_2025_B_6986901.json : [Errno 2] No such file or directory: 'D:\\Tender System\\TenderSystem - Copy\\TEMP_WORKERS\\pdf_W1\\GEM_2025_B_6986901.pdf'
+
+Processing PDFs: 100%|##########| 2/2 [00:01<00:00,  1.50it/s]
+2025-12-25 01:39:26,950 INFO Extraction finished. Total=2 Success=0 Failed=2
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 847, in <module>
+    main()
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 831, in main
+    run_pipeline(
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 782, in run_pipeline
+    out_path, ok, msg = build_fulldata_json(out_folder, fulldata_folder, FULLDATA_FILENAME)
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 657, in build_fulldata_json
+    files = [f for f in sorted(os.listdir(output_folder)) if f.lower().endswith(".json")]
+FileNotFoundError: [WinError 3] The system cannot find the path specified: 'D:\\Tender System\\TenderSystem - Copy\\TEMP_WORKERS\\out_W1'
+
+2025-12-25 01:39:27,077 [WARNING] [W1] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1
+2025-12-25 01:39:27,078 [ERROR] [W1] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_6973995.pdf
+2025-12-25 01:39:27,078 [INFO] [W5] Starting job for GEM/2025/B/6998605
+2025-12-25 01:39:27,078 [INFO] Job finished: bid=GEM/2025/B/6973995 worker=1 status=False
+2025-12-25 01:39:27,079 [INFO] [W5] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8710894
+2025-12-25 01:39:27,393 [INFO] [W4] Downloaded https://bidplus.gem.gov.in/showbidDocument/8712782 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4\GEM_2025_B_7000293.pdf (size=169318)
+2025-12-25 01:39:27,411 [INFO] [W4] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W4 --extract-workers 1
+2025-12-25 01:39:27,806 [INFO] [W5] Downloaded https://bidplus.gem.gov.in/showbidDocument/8710894 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5\GEM_2025_B_6998605.pdf (size=175305)
+2025-12-25 01:39:27,827 [INFO] [W5] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W5 --extract-workers 1
+2025-12-25 01:39:31,157 [INFO] [W2] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:31,170 [INFO] DB saved for GEM/2025/B/6977788
+2025-12-25 01:39:31,171 [INFO] [W2] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6977788.pdf
+2025-12-25 01:39:31,172 [INFO] [W2] Completed job for GEM/2025/B/6977788 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6977788.json
+2025-12-25 01:39:31,173 [INFO] [W1] Starting job for GEM/2025/B/6950188
+2025-12-25 01:39:31,173 [INFO] Job finished: bid=GEM/2025/B/6977788 worker=2 status=True
+2025-12-25 01:39:31,174 [INFO] [W1] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8655878
+2025-12-25 01:39:31,801 [INFO] [W1] Downloaded https://bidplus.gem.gov.in/showbidDocument/8655878 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_6950188.pdf (size=143663)
+2025-12-25 01:39:31,819 [INFO] [W1] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1 --extract-workers 1
+2025-12-25 01:39:35,127 [INFO] [W3] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:35,148 [INFO] DB saved for GEM/2025/B/6978356
+2025-12-25 01:39:35,151 [INFO] [W3] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6978356.pdf
+2025-12-25 01:39:35,152 [INFO] [W3] Completed job for GEM/2025/B/6978356 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6978356.json
+2025-12-25 01:39:35,153 [INFO] [W2] Starting job for GEM/2025/B/6971999
+2025-12-25 01:39:35,153 [INFO] Job finished: bid=GEM/2025/B/6978356 worker=3 status=True
+2025-12-25 01:39:35,154 [INFO] [W2] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8680468
+2025-12-25 01:39:35,814 [INFO] [W2] Downloaded https://bidplus.gem.gov.in/showbidDocument/8680468 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2\GEM_2025_B_6971999.pdf (size=169673)
+2025-12-25 01:39:35,848 [INFO] [W2] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W2 --extract-workers 1
+2025-12-25 01:39:41,292 [INFO] [W5] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:41,294 [INFO] [W4] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:41,307 [INFO] DB saved for GEM/2025/B/6998605
+2025-12-25 01:39:41,308 [INFO] [W5] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6998605.pdf
+2025-12-25 01:39:41,308 [INFO] DB saved for GEM/2025/B/6702914
+2025-12-25 01:39:41,309 [INFO] [W5] Completed job for GEM/2025/B/6998605 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6998605.json
+2025-12-25 01:39:41,310 [INFO] [W4] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6702914.pdf
+2025-12-25 01:39:41,310 [INFO] [W3] Starting job for GEM/2025/B/6574809
+2025-12-25 01:39:41,310 [INFO] Job finished: bid=GEM/2025/B/6998605 worker=5 status=True
+2025-12-25 01:39:41,310 [INFO] [W4] Completed job for GEM/2025/B/6702914 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6702914.json
+2025-12-25 01:39:41,312 [INFO] [W3] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8227133
+2025-12-25 01:39:41,312 [INFO] [W4] Starting job for GEM/2025/B/6863229
+2025-12-25 01:39:41,312 [INFO] Job finished: bid=GEM/2025/B/6702914 worker=4 status=True
+2025-12-25 01:39:41,316 [INFO] [W4] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8556764
+2025-12-25 01:39:41,950 [INFO] [W4] Downloaded https://bidplus.gem.gov.in/showbidDocument/8556764 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4\GEM_2025_B_6863229.pdf (size=122774)
+2025-12-25 01:39:41,958 [INFO] [W3] Downloaded https://bidplus.gem.gov.in/showbidDocument/8227133 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3\GEM_2025_B_6574809.pdf (size=115426)
+2025-12-25 01:39:41,973 [INFO] [W4] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W4 --extract-workers 1
+2025-12-25 01:39:41,984 [INFO] [W3] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W3 --extract-workers 1
+2025-12-25 01:39:42,478 [INFO] [W1] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:42,494 [INFO] DB saved for GEM/2025/B/6950188
+2025-12-25 01:39:42,495 [INFO] [W1] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6950188.pdf
+2025-12-25 01:39:42,496 [INFO] [W1] Completed job for GEM/2025/B/6950188 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6950188.json
+2025-12-25 01:39:42,497 [INFO] [W5] Starting job for GEM/2025/B/6978642
+2025-12-25 01:39:42,497 [INFO] Job finished: bid=GEM/2025/B/6950188 worker=1 status=True
+2025-12-25 01:39:42,498 [INFO] [W5] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8688759
+2025-12-25 01:39:43,171 [INFO] [W5] Downloaded https://bidplus.gem.gov.in/showbidDocument/8688759 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5\GEM_2025_B_6978642.pdf (size=157022)
+2025-12-25 01:39:43,190 [INFO] [W5] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W5 --extract-workers 1
+2025-12-25 01:39:45,971 [INFO] [W2] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:45,986 [INFO] DB saved for GEM/2025/B/6971999
+2025-12-25 01:39:45,987 [INFO] [W2] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6971999.pdf
+2025-12-25 01:39:45,988 [INFO] [W2] Completed job for GEM/2025/B/6971999 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6971999.json
+2025-12-25 01:39:45,989 [INFO] [W1] Starting job for GEM/2025/B/7001251
+2025-12-25 01:39:45,989 [INFO] Job finished: bid=GEM/2025/B/6971999 worker=2 status=True
+2025-12-25 01:39:45,990 [INFO] [W1] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8713807
+2025-12-25 01:39:46,644 [INFO] [W1] Downloaded https://bidplus.gem.gov.in/showbidDocument/8713807 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_7001251.pdf (size=139819)
+2025-12-25 01:39:46,675 [INFO] [W1] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1 --extract-workers 1
+2025-12-25 01:39:48,374 [INFO] [W3] Extractor finished. stdout len=0 stderr len=633
+2025-12-25 01:39:48,390 [INFO] DB saved for GEM/2025/B/6574809
+2025-12-25 01:39:48,393 [INFO] [W3] Deleted persistent PDF D:\Tender System\TenderSystem - Copy\PDF\GEM_2025_B_6574809.pdf
+2025-12-25 01:39:48,394 [INFO] [W3] Completed job for GEM/2025/B/6574809 -> D:\Tender System\TenderSystem - Copy\OUTPUT\GEM_2025_B_6574809.json
+2025-12-25 01:39:48,395 [INFO] [W2] Starting job for GEM/2025/B/6949384
+2025-12-25 01:39:48,395 [INFO] Job finished: bid=GEM/2025/B/6574809 worker=3 status=True
+2025-12-25 01:39:48,396 [INFO] [W2] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8654828
+2025-12-25 01:39:49,011 [INFO] [W2] Downloaded https://bidplus.gem.gov.in/showbidDocument/8654828 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2\GEM_2025_B_6949384.pdf (size=117511)
+2025-12-25 01:39:49,027 [INFO] [W2] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W2 --extract-workers 1
+2025-12-25 01:39:51,519 [ERROR] [W4] Extractor failed (rc=3221225786). stdout:  stderr: 2025-12-25 01:39:28,622 INFO Extracting PDF files: D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W4
+
+Processing PDFs:   0%|          | 0/2 [00:00<?, ?it/s]
+Processing PDFs:   0%|          | 0/2 [00:22<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 636, in batch_extract
+    for fut in iterator:
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\tqdm\std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 245, in as_completed
+    waiter.event.wait(wait_timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 607, in wait
+    signaled = self._cond.wait(timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 847, in <module>
+    main()
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 831, in main
+    run_pipeline(
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 763, in run_pipeline
+    results = batch_extract(pdf_folder, out_folder, extract_workers_final, use_ocr_if_needed, status_path=status_path)
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 632, in batch_extract
+    with ProcessPoolExecutor(max_workers=max_workers) as exe:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 649, in __exit__
+    self.shutdown(wait=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\process.py", line 780, in shutdown
+    self._executor_manager_thread.join()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1096, in join
+    self._wait_for_tstate_lock()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1116, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+KeyboardInterrupt
+
+2025-12-25 01:39:51,520 [WARNING] [W4] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W4
+2025-12-25 01:39:51,520 [ERROR] [W4] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4\GEM_2025_B_7000293.pdf
+2025-12-25 01:39:51,523 [INFO] [W3] Starting job for GEM/2025/B/6885281
+2025-12-25 01:39:51,523 [INFO] Received signal 2. Will finish current batch then exit.
+2025-12-25 01:39:51,524 [INFO] Job finished: bid=GEM/2025/B/7000293 worker=4 status=False
+2025-12-25 01:39:51,525 [INFO] [W3] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8581931
+2025-12-25 01:39:51,537 [ERROR] [W1] Extractor failed (rc=3221225786). stdout:  stderr: 2025-12-25 01:39:47,725 INFO Extracting PDF files: D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1
+
+Processing PDFs:   0%|          | 0/1 [00:00<?, ?it/s]
+Processing PDFs:   0%|          | 0/1 [00:03<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 636, in batch_extract
+    for fut in iterator:
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\tqdm\std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 245, in as_completed
+    waiter.event.wait(wait_timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 607, in wait
+    signaled = self._cond.wait(timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 847, in <module>
+    main()
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 831, in main
+    run_pipeline(
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 763, in run_pipeline
+    results = batch_extract(pdf_folder, out_folder, extract_workers_final, use_ocr_if_needed, status_path=status_path)
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 632, in batch_extract
+    with ProcessPoolExecutor(max_workers=max_workers) as exe:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 649, in __exit__
+    self.shutdown(wait=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\process.py", line 780, in shutdown
+    self._executor_manager_thread.join()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1096, in join
+    self._wait_for_tstate_lock()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1116, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+KeyboardInterrupt
+
+2025-12-25 01:39:51,539 [WARNING] [W1] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W1
+2025-12-25 01:39:51,539 [ERROR] [W1] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W1\GEM_2025_B_7001251.pdf
+2025-12-25 01:39:51,541 [INFO] [W4] Starting job for GEM/2025/B/7000540
+2025-12-25 01:39:51,541 [INFO] Job finished: bid=GEM/2025/B/7001251 worker=1 status=False
+2025-12-25 01:39:51,543 [INFO] [W4] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8713051
+2025-12-25 01:39:51,549 [ERROR] [W5] Extractor failed (rc=3221225786). stdout:  stderr: 2025-12-25 01:39:44,069 INFO Extracting PDF files: D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W5
+
+Processing PDFs:   0%|          | 0/1 [00:00<?, ?it/s]
+Processing PDFs:   0%|          | 0/1 [00:06<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 636, in batch_extract
+    for fut in iterator:
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\tqdm\std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 245, in as_completed
+    waiter.event.wait(wait_timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 607, in wait
+    signaled = self._cond.wait(timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 847, in <module>
+    main()
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 831, in main
+    run_pipeline(
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 763, in run_pipeline
+    results = batch_extract(pdf_folder, out_folder, extract_workers_final, use_ocr_if_needed, status_path=status_path)
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 632, in batch_extract
+    with ProcessPoolExecutor(max_workers=max_workers) as exe:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 649, in __exit__
+    self.shutdown(wait=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\process.py", line 780, in shutdown
+    self._executor_manager_thread.join()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1096, in join
+    self._wait_for_tstate_lock()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1116, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+KeyboardInterrupt
+
+2025-12-25 01:39:51,550 [WARNING] [W5] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W5
+2025-12-25 01:39:51,551 [ERROR] [W5] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5\GEM_2025_B_6978642.pdf
+2025-12-25 01:39:51,552 [INFO] [W5] Starting job for GEM/2025/B/7000354
+2025-12-25 01:39:51,553 [INFO] Job finished: bid=GEM/2025/B/6978642 worker=5 status=False
+2025-12-25 01:39:51,554 [INFO] [W5] PDF URL: https://bidplus.gem.gov.in/showbidDocument/8712848
+2025-12-25 01:39:51,696 [ERROR] [W2] Extractor failed (rc=3221225786). stdout:  stderr: 2025-12-25 01:39:49,948 INFO Extracting PDF files: D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W2
+
+Processing PDFs:   0%|          | 0/1 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\multiprocessing\spawn.py", line 116, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\multiprocessing\spawn.py", line 125, in _main
+    prepare(preparation_data)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\multiprocessing\spawn.py", line 236, in prepare
+    _fixup_main_from_path(data['init_main_from_path'])
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\multiprocessing\spawn.py", line 287, in _fixup_main_from_path
+    main_content = runpy.run_path(main_path,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\runpy.py", line 289, in run_path
+    return _run_module_code(code, init_globals, run_name,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\runpy.py", line 96, in _run_module_code
+    _run_code(code, mod_globals, init_globals,
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 26, in <module>
+    import pytesseract
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pytesseract\__init__.py", line 2, in <module>
+    from .pytesseract import ALTONotSupported
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pytesseract\pytesseract.py", line 42, in <module>
+    import pandas as pd
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pandas\__init__.py", line 61, in <module>
+    from pandas.core.api import (
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pandas\core\api.py", line 47, in <module>
+    from pandas.core.groupby import (
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pandas\core\groupby\__init__.py", line 1, in <module>
+    from pandas.core.groupby.generic import (
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pandas\core\groupby\generic.py", line 68, in <module>
+    from pandas.core.frame import DataFrame
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pandas\core\frame.py", line 153, in <module>
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pandas\core\generic.py", line 187, in <module>
+    from pandas.core.methods.describe import describe_ndframe
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 879, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 975, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1074, in get_data
+KeyboardInterrupt
+
+Processing PDFs:   0%|          | 0/1 [00:01<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 847, in <module>
+    main()
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 831, in main
+    run_pipeline(
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 763, in run_pipeline
+    results = batch_extract(pdf_folder, out_folder, extract_workers_final, use_ocr_if_needed, status_path=status_path)
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 636, in batch_extract
+    for fut in iterator:
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\tqdm\std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 245, in as_completed
+    waiter.event.wait(wait_timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 607, in wait
+    signaled = self._cond.wait(timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+2025-12-25 01:39:51,698 [WARNING] [W2] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W2
+2025-12-25 01:39:51,698 [ERROR] [W2] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W2\GEM_2025_B_6949384.pdf
+2025-12-25 01:39:51,699 [INFO] Job finished: bid=GEM/2025/B/6949384 worker=2 status=False
+2025-12-25 01:39:51,791 [ERROR] [W4] Extractor failed (rc=3221225786). stdout:  stderr: 2025-12-25 01:39:43,142 INFO Extracting PDF files: D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W4
+
+Processing PDFs:   0%|          | 0/2 [00:00<?, ?it/s]
+Processing PDFs:   0%|          | 0/2 [00:07<?, ?it/s]
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 636, in batch_extract
+    for fut in iterator:
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\tqdm\std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 245, in as_completed
+    waiter.event.wait(wait_timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 607, in wait
+    signaled = self._cond.wait(timeout)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 320, in wait
+    waiter.acquire()
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 847, in <module>
+    main()
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 831, in main
+    run_pipeline(
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 763, in run_pipeline
+    results = batch_extract(pdf_folder, out_folder, extract_workers_final, use_ocr_if_needed, status_path=status_path)
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 632, in batch_extract
+    with ProcessPoolExecutor(max_workers=max_workers) as exe:
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\_base.py", line 649, in __exit__
+    self.shutdown(wait=True)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\concurrent\futures\process.py", line 780, in shutdown
+    self._executor_manager_thread.join()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1096, in join
+    self._wait_for_tstate_lock()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\threading.py", line 1116, in _wait_for_tstate_lock
+    if lock.acquire(block, timeout):
+KeyboardInterrupt
+
+2025-12-25 01:39:51,792 [WARNING] [W4] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W4
+2025-12-25 01:39:51,792 [ERROR] [W4] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W4\GEM_2025_B_6863229.pdf
+2025-12-25 01:39:51,793 [INFO] Job finished: bid=GEM/2025/B/6863229 worker=4 status=False
+2025-12-25 01:39:52,070 [WARNING] [W4] Download attempt 1 failed for https://bidplus.gem.gov.in/showbidDocument/8713051: [Errno 2] No such file or directory: 'D:\\Tender System\\TenderSystem - Copy\\TEMP_WORKERS\\pdf_W4\\GEM_2025_B_7000540.pdf.part'
+2025-12-25 01:39:52,212 [INFO] [W5] Downloaded https://bidplus.gem.gov.in/showbidDocument/8712848 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5\GEM_2025_B_7000354.pdf (size=185297)
+2025-12-25 01:39:52,233 [INFO] [W5] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W5 --extract-workers 1
+2025-12-25 01:39:52,262 [INFO] [W3] Downloaded https://bidplus.gem.gov.in/showbidDocument/8581931 -> D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3\GEM_2025_B_6885281.pdf (size=136184)
+2025-12-25 01:39:52,280 [INFO] [W3] Running extractor: D:\Tender System\TenderSystem - Copy\venv\Scripts\python.exe D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py --skip-download --pdf-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3 --out-folder D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W3 --extract-workers 1
+2025-12-25 01:39:52,355 [ERROR] [W5] Extractor failed (rc=1). stdout:  stderr: Fatal Python error: init_import_site: Failed to import the site module
+Python runtime state: initialized
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\site.py", line 617, in <module>
+    main()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\site.py", line 610, in main
+    execsitecustomize()
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.10_3.10.3056.0_x64__qbz5n2kfra8p0\lib\site.py", line 549, in execsitecustomize
+    import sitecustomize
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1002, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 945, in _find_spec
+  File "<frozen importlib._bootstrap_external>", line 1439, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 1411, in _get_spec
+  File "<frozen importlib._bootstrap_external>", line 1572, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 105, in _path_join
+KeyboardInterrupt
+
+2025-12-25 01:39:52,356 [WARNING] [W5] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W5
+2025-12-25 01:39:52,357 [ERROR] [W5] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W5\GEM_2025_B_7000354.pdf
+2025-12-25 01:39:52,358 [INFO] Received signal 2. Will finish current batch then exit.
+2025-12-25 01:39:52,358 [INFO] Job finished: bid=GEM/2025/B/7000354 worker=5 status=False
+2025-12-25 01:39:52,756 [ERROR] [W3] Extractor failed (rc=3221225786). stdout:  stderr: Traceback (most recent call last):
+  File "D:\Tender System\TenderSystem - Copy\extractor\url_pdf_extraction.py", line 25, in <module>
+    import pdfplumber
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pdfplumber\__init__.py", line 15, in <module>
+    from .pdf import PDF
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pdfplumber\pdf.py", line 8, in <module>
+    from pdfminer.layout import LAParams
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pdfminer\layout.py", line 21, in <module>
+    from pdfminer.pdfinterp import Color, PDFGraphicState
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pdfminer\pdfinterp.py", line 10, in <module>
+    from pdfminer.pdfdevice import PDFDevice, PDFTextSeq
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pdfminer\pdfdevice.py", line 16, in <module>
+    from pdfminer.pdfpage import PDFPage
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pdfminer\pdfpage.py", line 6, in <module>
+    from pdfminer.pdfdocument import (
+  File "D:\Tender System\TenderSystem - Copy\venv\lib\site-packages\pdfminer\pdfdocument.py", line 23, in <module>
+    from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1002, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 945, in _find_spec
+  File "<frozen importlib._bootstrap_external>", line 1439, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 1411, in _get_spec
+  File "<frozen importlib._bootstrap_external>", line 1548, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 1609, in _fill_cache
+KeyboardInterrupt
+
+2025-12-25 01:39:52,756 [WARNING] [W3] Extractor produced no JSON files in D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\out_W3
+2025-12-25 01:39:52,756 [ERROR] [W3] Extractor failed for D:\Tender System\TenderSystem - Copy\TEMP_WORKERS\pdf_W3\GEM_2025_B_6885281.pdf
+2025-12-25 01:39:52,757 [INFO] Received signal 2. Will finish current batch then exit.
+2025-12-25 01:39:52,757 [INFO] Job finished: bid=GEM/2025/B/6885281 worker=3 status=False
+2025-12-25 01:39:52,844 [WARNING] [W4] Download attempt 2 failed for https://bidplus.gem.gov.in/showbidDocument/8713051: [Errno 2] No such file or directory: 'D:\\Tender System\\TenderSystem - Copy\\TEMP_WORKERS\\pdf_W4\\GEM_2025_B_7000540.pdf.part'
+2025-12-25 01:39:54,108 [WARNING] [W4] Download attempt 3 failed for https://bidplus.gem.gov.in/showbidDocument/8713051: [Errno 2] No such file or directory: 'D:\\Tender System\\TenderSystem - Copy\\TEMP_WORKERS\\pdf_W4\\GEM_2025_B_7000540.pdf.part'
+2025-12-25 01:39:55,618 [ERROR] [W4] All download attempts failed for https://bidplus.gem.gov.in/showbidDocument/8713051: [Errno 2] No such file or directory: 'D:\\Tender System\\TenderSystem - Copy\\TEMP_WORKERS\\pdf_W4\\GEM_2025_B_7000540.pdf.part'
+2025-12-25 01:39:55,620 [ERROR] [W4] Failed to download PDF for GEM/2025/B/7000540
+2025-12-25 01:39:55,621 [INFO] Received signal 2. Will finish current batch then exit.
+2025-12-25 01:39:55,622 [INFO] Job finished: bid=GEM/2025/B/7000540 worker=4 status=False
+2025-12-25 01:39:55,622 [INFO] Batch complete. Total=20 Success=11 Failed=9
+2025-12-25 01:39:55,623 [INFO] Shutdown detected after sleep - breaking
+2025-12-25 01:39:55,623 [INFO] Pipeline exiting cleanly.

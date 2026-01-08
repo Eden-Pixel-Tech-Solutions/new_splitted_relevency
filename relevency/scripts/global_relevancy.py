@@ -1236,7 +1236,7 @@ Examples:
                 print(format_output(result, verbose=args.verbose))
     else:
         # Single/multi query mode
-        q = " ".join(args.query) if args.query else "5 Part Automated Hematology Analyser (V2) (Q2) , Operating Laparoscope with instrumentation , HD Endoscopy system , Diagnostic clinical Audiometer , Eclampsia Cot , Fully Automatic Rotary Microtome , Binocular Microscope , Monocular Version Compound Microscope, Polyglactine 910 Polyglycolic Acid"
+        q = " ".join(args.query) if args.query else "Haemostatic sponge gelatin 80 mm long 50mm broad 10 mm thick pkt of 10"
         
         res = predict(q, top_k=args.top)
         

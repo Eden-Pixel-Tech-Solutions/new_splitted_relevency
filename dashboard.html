@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tender Processing Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+            background: #0f172a;
+            min-height: 100vh;
+            padding: 24px;
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(168, 85, 247, 0.1) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .header {
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(20px);
+            padding: 40px;
+            border-radius: 24px;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            margin-bottom: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #6366f1, #a855f7, transparent);
+        }
+        
+        .header h1 {
+            color: #f8fafc;
+            font-size: clamp(1.8em, 4vw, 2.5em);
+            font-weight: 700;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        
+        .header p {
+            color: #94a3b8;
+            font-size: clamp(1em, 2vw, 1.1em);
+            font-weight: 400;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+        
+        @media (max-width: 768px) {
+            .stats-grid {
+                grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+                gap: 16px;
+            }
+        }
+        
+        .stat-card {
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(20px);
+            padding: 28px;
+            border-radius: 20px;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--card-color), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
+            border-color: var(--card-color);
+        }
+        
+        .stat-card:hover::before {
+            opacity: 1;
+        }
+        
+        .stat-card h3 {
+            color: #94a3b8;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+        
+        .stat-card .value {
+            font-size: clamp(2em, 5vw, 2.8em);
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--card-color);
+            line-height: 1;
+        }
+        
+        .stat-card .subtext {
+            color: #64748b;
+            font-size: 0.9em;
+        }
+        
+        .stat-card.total { --card-color: #6366f1; }
+        .stat-card.processed { --card-color: #10b981; }
+        .stat-card.pending { --card-color: #f59e0b; }
+        .stat-card.failed { --card-color: #ef4444; }
+        .stat-card.time { --card-color: #a855f7; }
+        .stat-card.time .value { font-size: clamp(1.5em, 4vw, 2em); }
+        
+        .progress-section {
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(20px);
+            padding: 36px;
+            border-radius: 24px;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            margin-bottom: 32px;
+        }
+        
+        .progress-section h2 {
+            color: #f8fafc;
+            margin-bottom: 24px;
+            font-size: 1.5em;
+            font-weight: 600;
+        }
+        
+        .progress-bar-container {
+            background: rgba(15, 23, 42, 0.6);
+            height: 48px;
+            border-radius: 24px;
+            overflow: hidden;
+            position: relative;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+        
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%);
+            transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.1em;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .progress-bar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            animation: shimmer 2s infinite;
+        }
+        
+        @keyframes shimmer {
+            to {
+                left: 200%;
+            }
+        }
+        
+        .log-section {
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(20px);
+            padding: 36px;
+            border-radius: 24px;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+        
+        .log-section h2 {
+            color: #f8fafc;
+            margin-bottom: 24px;
+            font-size: 1.5em;
+            font-weight: 600;
+        }
+        
+        .log-container {
+            background: rgba(15, 23, 42, 0.9);
+            color: #e2e8f0;
+            padding: 24px;
+            border-radius: 16px;
+            max-height: 400px;
+            overflow-y: auto;
+            font-family: 'Monaco', 'Menlo', 'Courier New', monospace;
+            font-size: 0.9em;
+            border: 1px solid rgba(99, 102, 241, 0.1);
+            scrollbar-width: thin;
+            scrollbar-color: #4b5563 #1e293b;
+        }
+        
+        .log-container::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .log-container::-webkit-scrollbar-track {
+            background: #1e293b;
+            border-radius: 8px;
+        }
+        
+        .log-container::-webkit-scrollbar-thumb {
+            background: #4b5563;
+            border-radius: 8px;
+        }
+        
+        .log-container::-webkit-scrollbar-thumb:hover {
+            background: #6366f1;
+        }
+        
+        .log-entry {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(51, 65, 85, 0.5);
+            animation: fadeIn 0.3s ease;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .log-entry:last-child {
+            border-bottom: none;
+        }
+        
+        .log-entry .timestamp {
+            color: #94a3b8;
+            margin-right: 12px;
+            font-weight: 600;
+        }
+        
+        .log-entry.success { color: #10b981; }
+        .log-entry.error { color: #ef4444; }
+        .log-entry.info { color: #60a5fa; }
+        .log-entry.warning { color: #fbbf24; }
+        
+        .controls {
+            display: flex;
+            gap: 16px;
+            margin-top: 24px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .refresh-btn {
+            background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            color: white;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 12px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 16px rgba(99, 102, 241, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .refresh-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(99, 102, 241, 0.4);
+        }
+        
+        .refresh-btn:active {
+            transform: translateY(0);
+        }
+        
+        .auto-refresh {
+            color: #94a3b8;
+            font-size: 0.9em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .status-indicator {
+            width: 8px;
+            height: 8px;
+            background: #10b981;
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.5;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 16px;
+            }
+            
+            .header, .progress-section, .log-section {
+                padding: 24px;
+            }
+            
+            .stat-card {
+                padding: 20px;
+            }
+            
+            .log-container {
+                max-height: 300px;
+                font-size: 0.85em;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.5em;
+            }
+            
+            .progress-bar-container {
+                height: 40px;
+            }
+            
+            .refresh-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Tender Processing Dashboard</h1>
+            <p>Real-time monitoring of tender processing pipeline</p>
+        </div>
+        
+        <div class="stats-grid">
+            <div class="stat-card total">
+                <h3>Total Tenders</h3>
+                <div class="value" id="totalTenders">-</div>
+                <div class="subtext">In database</div>
+            </div>
+            
+            <div class="stat-card processed">
+                <h3>Processed</h3>
+                <div class="value" id="processedCount">-</div>
+                <div class="subtext">Successfully completed</div>
+            </div>
+            
+            <div class="stat-card pending">
+                <h3>Pending</h3>
+                <div class="value" id="pendingCount">-</div>
+                <div class="subtext">Awaiting processing</div>
+            </div>
+            
+            <div class="stat-card failed">
+                <h3>Failed</h3>
+                <div class="value" id="failedCount">-</div>
+                <div class="subtext">Processing errors</div>
+            </div>
+            
+            <div class="stat-card time">
+                <h3>Est. Time Remaining</h3>
+                <div class="value" id="estimatedTime">-</div>
+                <div class="subtext">Based on avg. speed</div>
+            </div>
+        </div>
+        
+        <div class="progress-section">
+            <h2>Processing Progress</h2>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar" style="width: 0%">
+                    <span id="progressText">0%</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="log-section">
+            <h2>Processing Log</h2>
+            <div class="log-container" id="logContainer">
+                <div class="log-entry info">
+                    <span class="timestamp">[--:--:--]</span>
+                    <span>Waiting for data...</span>
+                </div>
+            </div>
+            <div class="controls">
+                <button class="refresh-btn" onclick="fetchStats()">
+                    <span>🔄</span>
+                    <span>Refresh Now</span>
+                </button>
+                <div class="auto-refresh">
+                    <span class="status-indicator"></span>
+                    <span>Auto-refreshing every 5 seconds</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        async function fetchStats() {
+            try {
+                const response = await fetch('/api/stats');
+                const data = await response.json();
+                
+                document.getElementById('totalTenders').textContent = data.total.toLocaleString();
+                document.getElementById('processedCount').textContent = data.processed.toLocaleString();
+                document.getElementById('pendingCount').textContent = data.pending.toLocaleString();
+                document.getElementById('failedCount').textContent = data.failed.toLocaleString();
+                
+                const progress = data.total > 0 ? (data.processed / data.total * 100).toFixed(1) : 0;
+                document.getElementById('progressBar').style.width = progress + '%';
+                document.getElementById('progressText').textContent = progress + '%';
+                
+                if (data.avg_time_per_tender && data.pending > 0) {
+                    const remainingSeconds = data.avg_time_per_tender * data.pending;
+                    document.getElementById('estimatedTime').textContent = formatTime(remainingSeconds);
+                } else {
+                    document.getElementById('estimatedTime').textContent = '-';
+                }
+                
+                if (data.recent_logs && data.recent_logs.length > 0) {
+                    updateLog(data.recent_logs);
+                }
+                
+            } catch (error) {
+                console.error('Error fetching stats:', error);
+            }
+        }
+        
+        function updateLog(logs) {
+            const logContainer = document.getElementById('logContainer');
+            logContainer.innerHTML = '';
+            
+            logs.forEach(log => {
+                const entry = document.createElement('div');
+                entry.className = `log-entry ${log.type}`;
+                entry.innerHTML = `
+                    <span class="timestamp">[${log.timestamp}]</span>
+                    <span>${log.message}</span>
+                `;
+                logContainer.appendChild(entry);
+            });
+            
+            logContainer.scrollTop = logContainer.scrollHeight;
+        }
+        
+        function formatTime(seconds) {
+            if (seconds < 60) return `${Math.round(seconds)}s`;
+            if (seconds < 3600) return `${Math.round(seconds / 60)}m`;
+            const hours = Math.floor(seconds / 3600);
+            const minutes = Math.round((seconds % 3600) / 60);
+            return `${hours}h ${minutes}m`;
+        }
+        
+        setInterval(fetchStats, 5000);
+        fetchStats();
+    </script>
+</body>
+</html>

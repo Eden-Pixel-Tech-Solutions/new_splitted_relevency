@@ -1,0 +1,66 @@
+RAPIDS_KEYWORDS = {
+
+    # --- Technology / Format ---
+    "rapid",
+    "rapid test",
+    "rapid kit",
+    "rapid card",
+    "test card",
+    "card test",
+    "strip",
+    "test strip",
+    "flow through",
+    "flow thr",
+    "cassette",
+
+    # --- HIV ---
+    "hiv",
+    "hiv rapid",
+    "hiv test",
+    "hiv card",
+    "hiv strip",
+    "hiv quadr",
+
+    # --- HCV ---
+    "hcv",
+    "hcv kit",
+    "hcv rapid",
+    "hcv test",
+    "hcv card",
+    "hcv truedr",
+
+    # --- HBV / HBsAg ---
+    "hbv",
+    "hbsag",
+    "hbsag rapid",
+    "hbsag card",
+
+    # --- Dengue ---
+    "dengue",
+    "dengue card",
+    "dengue test",
+    "dengue rapid",
+    "ns1",
+    "dengue ns1",
+
+    # --- Typhoid ---
+    "typhoid",
+    "typhoid test",
+    "typhoid card",
+    "typhoid rapid",
+
+    # --- Malaria ---
+    "malaria",
+    "malaria rapid",
+    "malaria card",
+    "malaria pan",
+
+    # --- Hemoglobin / Sugar ---
+    "hemoglobin",
+    "hb strip",
+    "hemoglobin strip",
+    "rbs",
+    "rbs strip",
+    "glucose strip",
+
+}
